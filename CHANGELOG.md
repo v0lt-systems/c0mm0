@@ -2,6 +2,48 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-11-29
+
+### Added (10)
+- Destatis GENESIS-Online — REST/JSON web service (`destatis-genesis-online-rest-api`)
+- Elexon BMRS — Insights Solution API (`elexon-bmrs-api`)
+- HM Land Registry Price Paid Data — bulk CSV downloads (`hm-land-registry-price-paid-data-bulk-csv`)
+- HM Land Registry Price Paid Data — linked data SPARQL API (`hm-land-registry-price-paid-data-sparql-api`)
+- Luchtmeetnet open API (`luchtmeetnet-open-api`)
+- PDOK Locatieserver — Dutch address and place geocoding API (`pdok-locatieserver-api`)
+- REData — Red Eléctrica electricity data API (`ree-redata-api`)
+- éCO2mix — RTE national real-time electricity data (`rte-eco2mix-national-tr-api`)
+- Umweltbundesamt Air Data API v2 (`umweltbundesamt-air-data-api`)
+- VIES — EU VAT number validation API (`vies-vat-number-validation-api`)
+
+### State changes (132)
+- Accessi esterni (`accessi-esterni`) — UNVERIFIED → VERIFIED
+- Adresses de Rennes Métropole renseignées par divers zonages (`adresses-de-rennes-metropole-renseignees-par-divers-zonages`) — STALE → VERIFIED
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — VERIFIED → STALE
+- Aide à projet arts de la rue et arts du cirque 2013 (`aide-a-projet-arts-de-la-rue-et-arts-du-cirque-2013`) — STALE → VERIFIED
+- Aide aux festivals de musiques actuelles et amplifiées 2011-2014 (`aide-aux-festivals-de-musiques-actuelles-et-amplifiees-2011-2014`) — STALE → VERIFIED
+- Aides en investissement au titre des dispositifs patrimoine (2005-2014) (`aides-en-investissement-au-titre-des-dispositifs-patrimoine-2005-2014`) — STALE → VERIFIED
+- API d&#039;Atmo Data, l&#039;agrégateur des flux open data des AASQA (`api-d039atmo-data-l039agregateur-des-flux-open-data-des-aasqa`) — STALE → VERIFIED
+- Apprentissage - effectifs détaillés 2011-2012 (`apprentissage-effectifs-detailles-2011-2012`) — STALE → VERIFIED
+- Arbres d'alignements - Ville de Versailles (`arbres-dalignements-ville-de-versailles`) — STALE → VERIFIED
+- [Archive] Emploi au lieu de travail 2020 selon la profession en Région Centre-Val de Loire (`archive-emploi-au-lieu-de-travail-2020-selon-la-profession-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive] Population 2020 par CSP en Région Centre-Val de Loire (`archive-population-2020-par-csp-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive] Population active 2020 en Région Centre-Val de Loire (`archive-population-active-2020-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive] Population active de 15 ans ou plus ayant un emploi par sexe, lieu de travail et moyen de transport-2018 (`archive-population-active-de-15-ans-ou-plus-ayant-un-emploi-par-sexe-lieu-de-travail-et-moyen-de-transport-2018`) — STALE → VERIFIED
+- [Archive]Elus au Conseil Régional Centre-Val de Loire- mandat 2015-2021 (`archiveelus-au-conseil-regional-centre-val-de-loire-mandat-2015-2021`) — STALE → VERIFIED
+- [Archive]Emploi au lieu de travail 2016 selon l'activité en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2016-selon-lactivite-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population 2016 par CSP en Région Centre-Val de Loire (`archivepopulation-2016-par-csp-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population 2018 par CSP en Région Centre-Val de Loire (`archivepopulation-2018-par-csp-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population active 2019 en Région Centre-Val de Loire (`archivepopulation-active-2019-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population active de 15 ans ou plus ayant un emploi par sexe, lieu de travail et moyen de transport  - 2016 (`archivepopulation-active-de-15-ans-ou-plus-ayant-un-emploi-par-sexe-lieu-de-travail-et-moyen-de-transport-2016`) — STALE → VERIFIED
+- Associations du Poinçonnet et leur subvention en 2021 (`associations-du-poinconnet-et-leur-subvention-en-2021`) — STALE → VERIFIED
+- Atlantic Marine Energy Test Site (AMETS) Marker Points (`atlantic-marine-energy-test-site-amets-marker-points`) — VERIFIED → STALE
+- Avis du Conseil économique, social et environnemental de la région Île-de-France (Ceser) (`avis-du-conseil-economique-social-et-environnemental-de-la-region-ile-de-france-ceser`) — STALE → VERIFIED
+- Bap ! Programme de la Biennale d'architecture et de paysage (`bap-programme-de-la-biennale-darchitecture-et-de-paysage`) — STALE → VERIFIED
+- Bassins de rivière d'Île-de-France (`bassins-de-riviere-dile-de-france`) — STALE → VERIFIED
+- Bénéficiaires du fonds de soutien Cinéma international (`beneficiaires-du-fonds-de-soutien-cinema-international`) — STALE → VERIFIED
+- …and 107 more
+
 ## 2026-11-28
 
 ### Removed (1)

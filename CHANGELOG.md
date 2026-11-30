@@ -2,6 +2,51 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-11-30
+
+### Added (3)
+- ARES business register API (Czech Republic) (`cz-ares-ekonomicke-subjekty-api`)
+- Rijkswaterstaat WaterWebservices 2.0 (DDL API 2.0) (`rijkswaterstaat-waterwebservices-ddl-api-2`)
+- RPO register of legal entities API (Slovakia) (`sk-rpo-register-pravnickych-osob-api`)
+
+### Removed (8)
+- City Statistics: Ausgewählte Variablen nach Städten und Agglomerationen 2020 (in German) (`city-statistics-ausgewhlte-variablen-nach-stdten-und-agglomerationen-2020-in-german-1`)
+- City Statistics transfrontalier: démographie (agglomérations 2020) (`city-statistics-transfrontalier-demographie-agglomerations-2020-1`)
+- Grenzüberschreitender City Statistics: Wirtschaft (Agglomerationen 2020) (`grenzuberschreitender-city-statistics-wirtschaft-agglomerationen-2020-1`)
+- IPA04 — Structural Business Statistics (`ipa04-structural-business-statistics-1`)
+- IPA06 - Structural Business Statistics (`ipa06-structural-business-statistics-1`)
+- ITXS01 - Ireland's Tax Statistics (`itxs01-irelands-tax-statistics-1`)
+- Transparence - Lobbying (`transparence-lobbying`)
+- Usages éphémères (`usages-ephemeres`)
+
+### State changes (78)
+- 2013 — Foreign population: Activity (`2013-foreign-population-activity`) — VERIFIED → STALE
+- 2013 — Foreign population: Chomage (`2013-foreign-population-chomage`) — VERIFIED → STALE
+- 2013 — Foreign population — Ile de France sheet (`2013-foreign-population-ile-de-france-sheet`) — VERIFIED → STALE
+- 2013 — Housing occupation status of immigrant and non-immigrant households (`2013-housing-occupation-status-of-immigrant-and-non-immigrant-households`) — VERIFIED → STALE
+- 2013 — Immigrant population — Pyramid of the ages (`2013-immigrant-population-pyramid-of-the-ages`) — VERIFIED → STALE
+- 2013 — Immigrant population: Type of households (`2013-immigrant-population-type-of-households`) — VERIFIED → STALE
+- Age and gender - Statistical data for Malmö's areas (`age-and-gender-statistical-data-for-malmos-areas`) — UNVERIFIED → VERIFIED
+- Anonymous vineyard parcels represented as polygons, 2018 — Auvergne-Rhône-Alpes (WFS service) (`anonymous-vineyard-parcels-represented-as-polygons-2018-auvergne-rhone-alpes-wfs-service`) — FAILING → UNVERIFIED
+- API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer (`api-de-candhis-observatoire-cotier-national-de-mesure-in-situ-des-etats-de-mer-france-metropole-et-outre-mer`) — VERIFIED → STALE
+- [Archive] Organismes de formation professionnelle en Région Centre-Val de Loire (données détaillées)-2023 (`archive-organismes-de-formation-professionnelle-en-region-centre-val-de-loire-donnees-detaillees-2023`) — STALE → VERIFIED
+- [Archive]Population active 2018 en Région Centre-Val de Loire (`archivepopulation-active-2018-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Atlantic Marine Energy Test Site (AMETS) Marker Points (`atlantic-marine-energy-test-site-amets-marker-points`) — STALE → VERIFIED
+- Base Cartográfica de Andalucía 1:10.000 (BCA10) (`base-cartografica-de-andalucia-110000-bca10`) — VERIFIED → UNVERIFIED
+- Budget 2017 - Région des Pays de la Loire - Recettes (`budget-2017-region-des-pays-de-la-loire-recettes`) — VERIFIED → STALE
+- Budget 2018 (BP) de la Région Centre-Val de Loire par politique publique régionale (`budget-2018-bp-de-la-region-centre-val-de-loire-par-politique-publique-regionale`) — STALE → VERIFIED
+- Deutsche Bundesbank — BSI - Banks in Germany (MFI and non-MFI credit institutions) (BBBK1) (`bundesbank-bsi-banks-in-germany-mfi-and-non-mfi-credit-institutions-bbbk1`) — VERIFIED → FAILING
+- Cars in traffic - Statistical data for Malmö's areas (`cars-in-traffic-statistical-data-for-malmos-areas`) — UNVERIFIED → VERIFIED
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — VERIFIED → UNVERIFIED
+- Καμένη έκταση στο Γεράκι Ηρακλείου - Ταξινόμηση Corine Land Cover (`corine-land-cover-4`) — STALE → VERIFIED
+- CyL population: inhabitants 2012 (`cyl-population-inhabitants-2012`) — STALE → VERIFIED
+- CyL population: inhabitants 2017 (`cyl-population-inhabitants-2017`) — STALE → VERIFIED
+- CyL population: inhabitants 2021 (`cyl-population-inhabitants-2021`) — STALE → VERIFIED
+- date-open-mnar (`date-open-mnar`) — STALE → VERIFIED
+- Daytime population (number of workplaces) according to SNI 2007, 2022- - Statistical data for Malmö's areas (`daytime-population-number-of-workplaces-according-to-sni-2007-2022-statistical-data-for-malmos-areas`) — UNVERIFIED → VERIFIED
+- Directorio de empresas y establecimientos con actividad económica en Andalucía (`directorio-de-empresas-y-establecimientos-con-actividad-economica-en-andalucia`) — UNVERIFIED → VERIFIED
+- …and 53 more
+
 ## 2026-11-29
 
 ### Added (10)

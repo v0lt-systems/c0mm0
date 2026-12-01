@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-01
+
+### State changes (100)
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — STALE → VERIFIED
+- Agenda - Assemblées du Conseil régional des Pays de la Loire [ Open Agenda ] (`agenda-assemblees-du-conseil-regional-des-pays-de-la-loire-open-agenda`) — VERIFIED → STALE
+- AIR: NO2 (`air-no2`) — VERIFIED → STALE
+- Annuaire des élu·e·s du Conseil régional de Bretagne (`annuaire-des-elues-du-conseil-regional-de-bretagne`) — VERIFIED → STALE
+- Anonymous vineyard parcels represented as polygons, 2018 — Auvergne-Rhône-Alpes (WFS service) (`anonymous-vineyard-parcels-represented-as-polygons-2018-auvergne-rhone-alpes-wfs-service`) — UNVERIFIED → FAILING
+- API Sirene open data (`api-sirene-open-data`) — UNVERIFIED → VERIFIED
+- [Archive]Emploi au lieu de travail 2018 selon le statut en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2018-selon-le-statut-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- [Archive]Population par âge en 2013 et 2018 en Région Centre-Val de Loire (`archivepopulation-par-age-en-2013-et-2018-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- [Archive]Population scolarisée par âge en 2021 en Région Centre-Val de Loire (`archivepopulation-scolarisee-par-age-en-2021-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- Area stradale (`area-stradale`) — STALE → VERIFIED
+- Base Cartográfica de Andalucía 1:10.000 (BCA10) (`base-cartografica-de-andalucia-110000-bca10`) — UNVERIFIED → VERIFIED
+- Bâtiments 3D projets (`batiments-3d-projets`) — VERIFIED → STALE
+- Breizhgo Car (`breizhgo-car`) — VERIFIED → STALE
+- Budget 2006 par nomenclature de la ville de Bordeaux (`budget-2006-par-nomenclature-de-la-ville-de-bordeaux`) — STALE → VERIFIED
+- Budget 2017 - Région des Pays de la Loire - Recettes (`budget-2017-region-des-pays-de-la-loire-recettes`) — STALE → VERIFIED
+- Cantonal inventory of trees for online consultation (`cantonal-inventory-of-trees-for-online-consultation`) — VERIFIED → STALE
+- Catchment Projects (`catchment-projects`) — STALE → VERIFIED
+- Citoyens & résidents - Points de sauvetage (`citoyens-residents-points-de-sauvetage`) — VERIFIED → FAILING
+- Communes 2024- Région Centre-Val de Loire (`communes-2024-region-centre-val-de-loire`) — VERIFIED → STALE
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — UNVERIFIED → VERIFIED
+- Corine Landcover 2012 (`corine-landcover-2012`) — VERIFIED → STALE
+- Cubierta terrestre del Principado de Asturias (`cubierta-terrestre-del-principado-de-asturias`) — UNVERIFIED → VERIFIED
+- Población CyL: habitantes 2019 (`cyl-population-inhabitants-2019`) — UNVERIFIED → VERIFIED
+- Déploiement du haut et très haut débit - Commune - Bordeaux Métropole (`deploiement-du-haut-et-tres-haut-debit-commune-bordeaux-metropole`) — VERIFIED → STALE
+- Distribución espacial de las tipologías constructivas catastrales en Andalucía (`distribucion-espacial-de-las-tipologias-constructivas-catastrales-en-andalucia`) — UNVERIFIED → VERIFIED
+- …and 75 more
+
 ## 2026-11-30
 
 ### Added (3)

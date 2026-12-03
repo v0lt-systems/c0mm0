@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-03
+
+### State changes (88)
+- Agenda - Assemblées du Conseil régional des Pays de la Loire [ Open Agenda ] (`agenda-assemblees-du-conseil-regional-des-pays-de-la-loire-open-agenda`) — STALE → VERIFIED
+- Alimentation et produits locaux GPS - 2024 (`alimentation-et-produits-locaux-gps-2024`) — VERIFIED → STALE
+- Annuaire des élu·e·s du Conseil régional de Bretagne (`annuaire-des-elues-du-conseil-regional-de-bretagne`) — STALE → VERIFIED
+- [Archive] Activité partielle - Effectifs demandés en région Centre-Val de Loire par département-trimestriel (`archive-activite-partielle-effectifs-demandes-en-region-centre-val-de-loire-par-departement-trimestriel`) — VERIFIED → STALE
+- [Archive]Emploi au lieu de travail 2018 selon l'activité en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2018-selon-lactivite-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- [Arrêtés GPS] Résultat de l'OCR dans data.GPS (`arretes-gps-resultat-de-locr-dans-datagps`) — VERIFIED → STALE
+- Arrondissements postaux (`arrondissements-postaux`) — VERIFIED → STALE
+- Breizhgo Car (`breizhgo-car`) — STALE → VERIFIED
+- Deutsche Bundesbank — BSI - Banks in Germany (MFI and non-MFI credit institutions) (BBBK1) (`bundesbank-bsi-banks-in-germany-mfi-and-non-mfi-credit-institutions-bbbk1`) — FAILING → VERIFIED
+- Citoyens & résidents - Points de sauvetage (`citoyens-residents-points-de-sauvetage`) — FAILING → VERIFIED
+- Compte Administratif 2017 de Bordeaux Métropole (`compte-administratif-2017-de-bordeaux-metropole`) — VERIFIED → STALE
+- Contours géographiques des EPCI 2021 en Région Centre-Val de Loire (`contours-geographiques-des-epci-2021-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Corine Landcover 2012 (`corine-landcover-2012`) — STALE → VERIFIED
+- Cubierta terrestre del Principado de Asturias (`cubierta-terrestre-del-principado-de-asturias`) — VERIFIED → UNVERIFIED
+- Date Registrul Unic al Transparenței Intereselor 2023 (`data-single-interest-transparency-register-2023`) — UNVERIFIED → VERIFIED
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia`) — VERIFIED → FAILING
+- Distribution of ibex colonies (`distribution-of-ibex-colonies`) — STALE → VERIFIED
+- Dotations de fonctionnement versées aux lycées de la Région Centre-Val de Loire en 2020 (`dotations-de-fonctionnement-versees-aux-lycees-de-la-region-centre-val-de-loire-en-2020`) — VERIFIED → STALE
+- Dureté du réseau d'eau potable SIG (`durete-du-reseau-deau-potable-sig`) — VERIFIED → STALE
+- European Central Bank — CSEC dataflow (`ecb-dataflow-csec`) — STALE → VERIFIED
+- European Central Bank — PCP dataflow (`ecb-dataflow-pcp`) — VERIFIED → STALE
+- European Central Bank — PDD dataflow (`ecb-dataflow-pdd`) — STALE → VERIFIED
+- European Central Bank — PTT dataflow (`ecb-dataflow-ptt`) — STALE → VERIFIED
+- Emplacement freefloating Bordeaux Métropole (`emplacement-freefloating-bordeaux-metropole`) — VERIFIED → STALE
+- Emplacements des bornes de recharge pour véhicules électriques au Poinçonnet (`emplacements-des-bornes-de-recharge-pour-vehicules-electriques-au-poinconnet`) — STALE → VERIFIED
+- …and 63 more
+
 ## 2026-12-01
 
 ### State changes (100)

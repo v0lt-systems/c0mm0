@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-04
+
+### State changes (55)
+- Agglo - Carroyage de population et emplois (`agglo-carroyage-de-population-et-emplois`) — VERIFIED → STALE
+- AIR: NO2 (`air-no2`) — STALE → VERIFIED
+- [Archive]Emploi au lieu de travail 2018 selon le statut en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2018-selon-le-statut-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population par âge en 2013 et 2018 en Région Centre-Val de Loire (`archivepopulation-par-age-en-2013-et-2018-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population scolarisée par âge en 2021 en Région Centre-Val de Loire (`archivepopulation-scolarisee-par-age-en-2021-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Áreas críticas frente al cambio climático: Fijación anual de dióxido de carbono (`areas-criticas-frente-al-cambio-climatico-fijacion-anual-de-dioxido-de-carbono`) — VERIFIED → UNVERIFIED
+- Communes 2024- Région Centre-Val de Loire (`communes-2024-region-centre-val-de-loire`) — STALE → VERIFIED
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — VERIFIED → UNVERIFIED
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia-1`) — VERIFIED → FAILING
+- Données essentielles de la commande publique de la Région Centre-Val de Loire -Arrêté 22/03/2019 - Marchés (`donnees-essentielles-de-la-commande-publique-de-la-region-centre-val-de-loire-arrete-22032019-marches`) — STALE → VERIFIED
+- European Central Bank — PEM dataflow (`ecb-dataflow-pem`) — STALE → VERIFIED
+- Edificio (`edificio`) — STALE → VERIFIED
+- Entities of the public sector (`entities-of-the-public-sector`) — VERIFIED → FAILING
+- Entities of the public sector (`entities-of-the-public-sector-1`) — VERIFIED → FAILING
+- General subdirections of the institutional public sector (`general-subdirections-of-the-institutional-public-sector`) — VERIFIED → FAILING
+- General subdirections of the institutional public sector (`general-subdirections-of-the-institutional-public-sector-1`) — VERIFIED → FAILING
+- Geothermisch ausgewertete Bohrungen (`geothermisch-ausgewertete-bohrungen`) — STALE → VERIFIED
+- Graphe de l'eau (`graphe-de-leau`) — VERIFIED → STALE
+- Indicateurs Airparif pour le territoire de GPS (`indicateurs-airparif-pour-le-territoire-de-gps`) — VERIFIED → STALE
+- Institutional public sector units assimilated to general management (`institutional-public-sector-units-assimilated-to-general-management`) — VERIFIED → FAILING
+- Institutional public sector units assimilated to general secretariat (`institutional-public-sector-units-assimilated-to-general-secretariat`) — VERIFIED → FAILING
+- Inventaire fédéral des zones alluviales d'importance nationale (`inventaire-federal-des-zones-alluviales-dimportance-nationale`) — VERIFIED → STALE
+- Inventaire général du patrimoine culturel d'Occitanie - Objets mobiliers (`inventaire-general-du-patrimoine-culturel-doccitanie-objets-mobiliers`) — STALE → VERIFIED
+- Legal nature public sector entities (`legal-nature-public-sector-entities`) — VERIFIED → FAILING
+- Lieux de vaccination (`lieux-de-vaccination`) — VERIFIED → STALE
+- …and 30 more
+
 ## 2026-12-03
 
 ### State changes (88)

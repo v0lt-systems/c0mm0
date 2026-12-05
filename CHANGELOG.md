@@ -2,6 +2,56 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-05
+
+### Added (15)
+- 4G mobile broadband (LTE) coverage (as a % of households) (`4g-mobile-broadband-lte-coverage-as-a-of-households`)
+- Cyprus National Open Data Portal — full catalogue, DCAT-AP 2.0 JSON (`cy-data-gov-cy-dcat-ap-catalogue`)
+- DataStat API (Czech Statistical Office) (`cz-csu-datastat-api`)
+- Cadastral map WMS (ČÚZK, Czech Republic) (`cz-cuzk-cadastral-map-wms`)
+- Danish Business Authority — published annual reports (XBRL) search API (`dk-virk-offentliggoerelser-api`)
+- Estonian e-Business Register — annual-report figures, open data (`ee-ariregister-annual-reports`)
+- Estonian e-Business Register — legal entities, daily open-data CSV (`ee-ariregister-lihtandmed-csv`)
+- Finnish Patent and Registration Office — XBRL financial statements API (`fi-prh-xbrl-financial-statements-api`)
+- Finnish Business Information System (YTJ) — all companies, daily bulk file (`fi-prh-ytj-all-companies`)
+- INSPIRE Kommunale Boden- und Raumplanung Stadt Hanau (`inspire-kommunale-boden-und-raumplanung-stadt-hanau`)
+- Statistics Iceland PxWeb API (`is-hagstofa-pxweb-api`)
+- Vegagerðin road and coastal geodata (ArcGIS REST) (`is-vegagerdin-arcgis-rest-data`)
+- Nøkkeltall fra årsregnskapet (`nkkeltall-fra-arsregnskapet`)
+- Tampereen opaskartta (`tampereen-opaskartta`)
+- Total revenues of the electronic communications sector (`total-revenues-of-the-electronic-communications-sector`)
+
+### Removed (1)
+- Ορθοφωτογραφίες υψηλής κλίμακας (LSO) (`lso`)
+
+### State changes (77)
+- Agglo - Aires urbaines - INSEE 2010 (`agglo-aires-urbaines-insee-2010`) — VERIFIED → STALE
+- Agglo - Mesures mobilité (linéaires) (`agglo-mesures-mobilite-lineaires`) — VERIFIED → STALE
+- API de Candhis - observatoire côtier national de mesure in situ des états de mer - France métropole et outre-mer (`api-de-candhis-observatoire-cotier-national-de-mesure-in-situ-des-etats-de-mer-france-metropole-et-outre-mer`) — STALE → VERIFIED
+- API Mon entreprise (`api-mon-entreprise`) — UNVERIFIED → VERIFIED
+- Áreas críticas frente al cambio climático: Fijación anual de dióxido de carbono (`areas-criticas-frente-al-cambio-climatico-fijacion-anual-de-dioxido-de-carbono`) — UNVERIFIED → VERIFIED
+- Aree di circolazione veicolare (`aree-di-circolazione-veicolare-27`) — STALE → VERIFIED
+- Bâtiments 3D projets (`batiments-3d-projets`) — STALE → VERIFIED
+- Cantonal inventory of trees for online consultation (`cantonal-inventory-of-trees-for-online-consultation`) — STALE → VERIFIED
+- Centres d'Incendie et de Secours en Loire-Atlantique (`centres-dincendie-et-de-secours-en-loire-atlantique`) — VERIFIED → STALE
+- City GE - Public WC (`city-ge-public-wc`) — VERIFIED → STALE
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — UNVERIFIED → VERIFIED
+- Conteneur d'apport volontaire (`conteneur-dapport-volontaire`) — STALE → FAILING
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia`) — FAILING → VERIFIED
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia-1`) — FAILING → VERIFIED
+- Degrés de danger dû aux crues des cours d'eau (`degres-de-danger-du-aux-crues-des-cours-deau`) — VERIFIED → STALE
+- Déploiement du haut et très haut débit - Commune - Bordeaux Métropole (`deploiement-du-haut-et-tres-haut-debit-commune-bordeaux-metropole`) — STALE → VERIFIED
+- European Central Bank — Balance of Payments and International Investment Position (BPS) (`ecb-balance-of-payments-and-international-investment-position-bps`) — VERIFIED → STALE
+- European Central Bank — PCP dataflow (`ecb-dataflow-pcp`) — STALE → VERIFIED
+- European Central Bank — PCT dataflow (`ecb-dataflow-pct`) — VERIFIED → STALE
+- European Central Bank — Investment Funds Balance Sheet Statistics (IVF) (`ecb-investment-funds-balance-sheet-statistics-ivf`) — VERIFIED → STALE
+- Entities of the public sector (`entities-of-the-public-sector`) — FAILING → VERIFIED
+- Entities of the public sector (`entities-of-the-public-sector-1`) — FAILING → VERIFIED
+- État de séparation des biens-fonds (`etat-de-separation-des-biens-fonds`) — VERIFIED → STALE
+- EU Funding - 2014-2020 - indicators (`eu-funding-2014-2020-indicators`) — STALE → VERIFIED
+- Expenditure in Division 700 - Housing economy (`expenditure-in-division-700-housing-economy-1`) — STALE → VERIFIED
+- …and 52 more
+
 ## 2026-12-04
 
 ### State changes (55)

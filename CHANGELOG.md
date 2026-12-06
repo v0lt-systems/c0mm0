@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-06
+
+### State changes (70)
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — VERIFIED → STALE
+- Alimentation et produits locaux GPS - 2024 (`alimentation-et-produits-locaux-gps-2024`) — STALE → VERIFIED
+- API Base nationale des défibrillateurs (`api-base-nationale-des-defibrillateurs`) — FAILING → UNVERIFIED
+- [Archive] Activité partielle - Effectifs demandés en région Centre-Val de Loire par département-trimestriel (`archive-activite-partielle-effectifs-demandes-en-region-centre-val-de-loire-par-departement-trimestriel`) — STALE → VERIFIED
+- [Archive]Emploi au lieu de travail 2018 selon l'activité en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2018-selon-lactivite-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archives]Effectifs salariés privés 2009-2019 par commune en Région Centre-Val de Loire (`archiveseffectifs-salaries-prives-2009-2019-par-commune-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- Area stradale (`area-stradale-28`) — STALE → VERIFIED
+- [Arrêtés GPS] Résultat de l'OCR dans data.GPS (`arretes-gps-resultat-de-locr-dans-datagps`) — STALE → VERIFIED
+- Arrondissements postaux (`arrondissements-postaux`) — STALE → VERIFIED
+- Budget primitif 2013 de Bordeaux Métropole (`budget-primitif-2013-de-bordeaux-metropole`) — VERIFIED → STALE
+- Budget primitif  2021 - Région Bretagne (`budget-primitif-2021-region-bretagne`) — VERIFIED → STALE
+- Cartografía 1:5000 (BTB 1:5000), máxima actualidad, de Bizkaia (`cartografia-15000-btb-15000-maxima-actualidad-de-bizkaia`) — VERIFIED → UNVERIFIED
+- Consommation annuelle d’électricité et gaz par IRIS et par code NAF - GPS (`consommation-annuelle-delectricite-et-gaz-par-iris-et-par-code-naf-gps`) — VERIFIED → STALE
+- Contours géographiques des communes 2018 en Région Centre-Val de Loire (`contours-geographiques-des-communes-2018-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- Covid19 - Entreprises unies en Bretagne (`covid19-entreprises-unies-en-bretagne`) — VERIFIED → STALE
+- Cubierta terrestre del Principado de Asturias (`cubierta-terrestre-del-principado-de-asturias`) — UNVERIFIED → VERIFIED
+- Dotations de fonctionnement versées aux lycées de la Région Centre-Val de Loire en 2020 (`dotations-de-fonctionnement-versees-aux-lycees-de-la-region-centre-val-de-loire-en-2020`) — STALE → VERIFIED
+- Dureté du réseau d'eau potable SIG (`durete-du-reseau-deau-potable-sig`) — STALE → VERIFIED
+- European Central Bank — Balance of Payments and International Investment Position (BPS) (`ecb-balance-of-payments-and-international-investment-position-bps`) — STALE → VERIFIED
+- European Central Bank — PCT dataflow (`ecb-dataflow-pct`) — STALE → VERIFIED
+- Élections législatives des 30 juin et 7 juillet 2024 - Résultats définitifs du 1er tour (`elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour`) — VERIFIED → STALE
+- Enterprises (EU) (Entrepreneurial register system):Germany, years, economic activities (sections),Employee size classes (`enterprises-eu-entrepreneurial-register-systemgermany-years-economic-activities-sectionsemployee-size-classes`) — VERIFIED → FAILING
+- Estadísticas Longitudinales de Supervivencia y Longevidad en Andalucía (`estadisticas-longitudinales-de-supervivencia-y-longevidad-en-andalucia`) — VERIFIED → UNVERIFIED
+- European Funds for Opolskie 2021-2027 by priorities (`european-funds-for-opolskie-2021-2027-by-priorities`) — VERIFIED → STALE
+- Gens du voyage (`gens-du-voyage`) — VERIFIED → STALE
+- …and 45 more
+
 ## 2026-12-05
 
 ### Added (15)

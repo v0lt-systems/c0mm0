@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-07
+
+### Added (1)
+- STATdata API (Statistical Office of the Slovak Republic) (`sk-susr-statdata-api`)
+
+### State changes (51)
+- Adresses géoréférencées non postales (`adresses-georeferencees-non-postales`) — VERIFIED → STALE
+- Agglo - Aires urbaines - Stratégie du PA (`agglo-aires-urbaines-strategie-du-pa`) — VERIFIED → STALE
+- Agglo - Carroyage de population et emplois (`agglo-carroyage-de-population-et-emplois`) — STALE → VERIFIED
+- AGGLO - Situation de 1567 à 1601 (`agglo-situation-de-1567-a-1601`) — VERIFIED → STALE
+- Áreas recreativas del Principado de Asturias (`areas-recreativas-del-principado-de-asturias`) — UNVERIFIED → FAILING
+- Bien-fonds d'arbres d'ornements (`bien-fonds-darbres-dornements`) — VERIFIED → STALE
+- Budget primitif  2021 - Région Bretagne (`budget-primitif-2021-region-bretagne`) — STALE → VERIFIED
+- Carte scolaire *Millésime 2022 (`carte-scolaire-millesime-2022`) — VERIFIED → STALE
+- Cartografía 1:5000 (BTB 1:5000), máxima actualidad, de Bizkaia (`cartografia-15000-btb-15000-maxima-actualidad-de-bizkaia`) — UNVERIFIED → VERIFIED
+- Collèges (`colleges`) — VERIFIED → STALE
+- Compte Administratif 2017 de Bordeaux Métropole (`compte-administratif-2017-de-bordeaux-metropole`) — STALE → VERIFIED
+- Corridors pour le déplacement de la grande faune (`corridors-pour-le-deplacement-de-la-grande-faune`) — VERIFIED → STALE
+- Covid19 - Entreprises unies en Bretagne (`covid19-entreprises-unies-en-bretagne`) — STALE → VERIFIED
+- Cubierta terrestre del Principado de Asturias (`cubierta-terrestre-del-principado-de-asturias`) — VERIFIED → UNVERIFIED
+- Domaine routier - Par revêtement level I en dessous du sol (`domaine-routier-par-revetement-level-i-en-dessous-du-sol`) — VERIFIED → STALE
+- European Central Bank — CSEC dataflow (`ecb-dataflow-csec`) — VERIFIED → STALE
+- European Central Bank — Quarterly Sector Accounts (QSA) (`ecb-quarterly-sector-accounts-qsa`) — VERIFIED → STALE
+- Emplacement freefloating Bordeaux Métropole (`emplacement-freefloating-bordeaux-metropole`) — STALE → VERIFIED
+- Enseignement spécialisé (`enseignement-specialise`) — VERIFIED → STALE
+- Estadísticas Longitudinales de Supervivencia y Longevidad en Andalucía (`estadisticas-longitudinales-de-supervivencia-y-longevidad-en-andalucia`) — UNVERIFIED → VERIFIED
+- État de séparation des biens-fonds (`etat-de-separation-des-biens-fonds`) — STALE → VERIFIED
+- Expenditure in Division 630 - Tourism (`expenditure-in-division-630-tourism-1`) — VERIFIED → STALE
+- Graphe de l'eau (`graphe-de-leau`) — STALE → VERIFIED
+- Groundwater Atmospheric Pressures (`groundwater-atmospheric-pressures`) — STALE → VERIFIED
+- Hidrografía (`hidrografia`) — UNVERIFIED → VERIFIED
+- …and 26 more
+
 ## 2026-12-06
 
 ### State changes (70)

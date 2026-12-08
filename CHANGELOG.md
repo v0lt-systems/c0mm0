@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-08
+
+### Removed (1)
+- Actions Numérique Responsable 2026 (`actions-numerique-responsable-2026`)
+
+### State changes (53)
+- 2013 - Composition des ménages immigrés (`2013-composition-of-immigrant-households`) — STALE → VERIFIED
+- 2013 - Population étrangère : Diplome IDF (`2013-foreign-population-idf-diploma`) — STALE → VERIFIED
+- 2013 - Ménages immigrés (`2013-immigrant-households`) — STALE → FAILING
+- Date statistice activitate A.N.C. Iunie 2018 (`activity-statistics-anc-june-2018`) — UNVERIFIED → VERIFIED
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — STALE → VERIFIED
+- Agglo - Aires urbaines - INSEE 2010 (`agglo-aires-urbaines-insee-2010`) — STALE → VERIFIED
+- Agglo - Mesures mobilité (linéaires) (`agglo-mesures-mobilite-lineaires`) — STALE → VERIFIED
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 200m, 2020-2049 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-200m-2020-2049`) — VERIFIED → STALE
+- [Archives]Effectifs salariés privés 2009-2019 par commune en Région Centre-Val de Loire (`archiveseffectifs-salaries-prives-2009-2019-par-commune-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Áreas recreativas del Principado de Asturias (`areas-recreativas-del-principado-de-asturias`) — FAILING → UNVERIFIED
+- Aree di circolazione veicolare (`aree-di-circolazione-veicolare-27`) — VERIFIED → STALE
+- Carte hydrogéologique du canton (`carte-hydrogeologique-du-canton`) — VERIFIED → STALE
+- Centres d'Incendie et de Secours en Loire-Atlantique (`centres-dincendie-et-de-secours-en-loire-atlantique`) — STALE → VERIFIED
+- City GE - Terraces on public domain (`city-ge-terraces-on-public-domain`) — VERIFIED → STALE
+- Conductivité thermique moyenne - sondes 100 m (`conductivite-thermique-moyenne-sondes-100-m`) — VERIFIED → STALE
+- Διάγραμμα 1/Δ/1969 (`diagramma-1d1969`) — VERIFIED → STALE
+- European Central Bank — International Reserves of the Eurosystem (RAS) (`ecb-international-reserves-of-the-eurosystem-ras`) — VERIFIED → FAILING
+- European Central Bank — Investment Funds Balance Sheet Statistics (IVF) (`ecb-investment-funds-balance-sheet-statistics-ivf`) — STALE → VERIFIED
+- European Central Bank — Quarterly Sector Accounts (QSA) (`ecb-quarterly-sector-accounts-qsa`) — STALE → VERIFIED
+- Ekološko pomembna območja (`ecologically-important-areas`) — STALE → VERIFIED
+- Edificio (`edificio`) — VERIFIED → STALE
+- Equipements culturels Occitanie : Bibliotheques publiques (`equipements-culturels-occitanie-bibliotheques-publiques`) — VERIFIED → STALE
+- Population étrangère - Logement (`foreign-population-housing`) — STALE → VERIFIED
+- Gens du voyage (`gens-du-voyage`) — STALE → VERIFIED
+- Geoschematics of sanitation - Special works (`geoschematics-of-sanitation-special-works`) — VERIFIED → STALE
+- …and 28 more
+
 ## 2026-12-07
 
 ### Added (1)

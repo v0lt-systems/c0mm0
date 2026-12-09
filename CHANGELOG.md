@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-09
+
+### State changes (37)
+- Агенция за устойчиво енергийно развитие (`ahentsyia-za-ustoychyvo-enerhyyno-razvytye`) — STALE → VERIFIED
+- Area stradale (`area-stradale`) — VERIFIED → STALE
+- Budget primitif 2017 de la ville de Bordeaux (`budget-primitif-2017-de-la-ville-de-bordeaux`) — VERIFIED → STALE
+- Budgets (`budgets`) — VERIFIED → STALE
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — VERIFIED → UNVERIFIED
+- Consommation annuelle d’électricité et gaz par IRIS et par code NAF - GPS (`consommation-annuelle-delectricite-et-gaz-par-iris-et-par-code-naf-gps`) — STALE → VERIFIED
+- Contours géographiques des communes 2018 en Région Centre-Val de Loire (`contours-geographiques-des-communes-2018-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Date Registrul Unic al Transparenței Intereselor 2023 (`data-single-interest-transparency-register-2023`) — VERIFIED → STALE
+- Délibérations (`deliberations`) — VERIFIED → STALE
+- Διάγραμμα 1/Δ/1969 (`diagramma-1d1969`) — STALE → VERIFIED
+- Δημοτικά Ιατρεία Δήμου Αθηναίων (`dimotika-iatreia-dimoy-athinaion`) — VERIFIED → STALE
+- European Central Bank — PCP dataflow (`ecb-dataflow-pcp`) — VERIFIED → STALE
+- European Funds for Opolskie 2021-2027 by priorities (`european-funds-for-opolskie-2021-2027-by-priorities`) — STALE → VERIFIED
+- Graphe de la mobilité - Aéroport (`graphe-de-la-mobilite-aeroport`) — STALE → VERIFIED
+- Groundwater Urban Waste Water Pressures (`groundwater-urban-waste-water-pressures`) — STALE → VERIFIED
+- Hidrografía (`hidrografia`) — UNVERIFIED → VERIFIED
+- Inventaire des érosions dues aux cours d'eau (`inventaire-des-erosions-dues-aux-cours-deau`) — VERIFIED → STALE
+- Inventaire régional du patrimoine géologique de Auvergne-Rhône-Alpes - Sites surfaciques (service WFS) (`inventaire-regional-du-patrimoine-geologique-de-auvergne-rhone-alpes-sites-surfaciques-service-wfs`) — UNVERIFIED → FAILING
+- Mapa electoral municipal de la Comunitat Valenciana: Elecciones Generales (`mapa-electoral-municipal-de-la-comunitat-valenciana-elecciones-generales-1`) — VERIFIED → UNVERIFIED
+- Modèle numérique de surface 2023 (`modele-numerique-de-surface-2023`) — STALE → VERIFIED
+- Noise Round 2 Rail (Night Time) (`noise-round-2-rail-night-time`) — STALE → VERIFIED
+- Nuage de points LiDAR 2020 (`nuage-de-points-lidar-2020`) — STALE → FAILING
+- Ortofoto de 2025 de la Provincia de Valencia en RGBI y de 15 cm de resolución (`ortofoto-de-2025-de-la-provincia-de-valencia-en-rgbi-y-de-15-cm-de-resolucion`) — UNVERIFIED → VERIFIED
+- Parcelles engagées en MAEC / CAB / MAB en Bretagne (confirmation d’engagement de la campagne PAC 2020) (`parcelles-engagees-en-maec-cab-mab-en-bretagne-confirmation-dengagement-de-la-campagne-pac-2020`) — VERIFIED → STALE
+- Part du territoire couvert par la végétation haute de plus de 2 mètres (`part-du-territoire-couvert-par-la-vegetation-haute-de-plus-de-2-metres`) — STALE → FAILING
+- …and 12 more
+
 ## 2026-12-08
 
 ### Removed (1)

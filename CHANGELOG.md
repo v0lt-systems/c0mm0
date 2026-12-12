@@ -2,6 +2,44 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-12
+
+### Removed (6)
+- Eaux usées - zonage du réseau - Angers Loire Métropole (`eaux-usees-zonage-du-reseau-angers-loire-metropole`)
+- Enterprises (EU) (Entrepreneurial register system):Germany, years, economic activities (sections),Employee size classes (`enterprises-eu-entrepreneurial-register-systemgermany-years-economic-activities-sectionsemployee-size-classes`)
+- Journées européennes du patrimoine 2025 en Île-de-France (`journees-europeennes-du-patrimoine-2025-en-ile-de-france`)
+- Legal entities (company register system):Germany, years, economic sectors (sections),employee size classes (`legal-entities-company-register-systemgermany-years-economic-sectors-sectionsemployee-size-classes`)
+- Rechtliche Einheiten (Unternehmensregister-System):Bundesländer, Jahre, Wirtschaftszweige (Abschnitte),Beschäftigtengrößenklassen (`legal-units-business-register-system-federal-states-years-economic-activities-sections-employment-size-classes-1`)
+- Validations sur le réseau ferré : Profils horaires par jour type (2ème trimestre 2025) (`validations-sur-le-reseau-ferre-profils-horaires-par-jour-type-2eme-trimestre-2025`)
+
+### State changes (161)
+- 2013 - Population étrangère : Activité (`2013-foreign-population-activity`) — STALE → VERIFIED
+- 2013 - Population étrangère : Chomage (`2013-foreign-population-chomage`) — STALE → FAILING
+- 2013 - Population étrangère - Fiche Ile de France (`2013-foreign-population-ile-de-france-sheet`) — STALE → VERIFIED
+- 2013 - Statut d’occupation du logement des ménages immigrés et non immigrés (`2013-housing-occupation-status-of-immigrant-and-non-immigrant-households`) — STALE → FAILING
+- 2013 - Population immigrée - Pyramide des âges (`2013-immigrant-population-pyramid-of-the-ages`) — STALE → VERIFIED
+- 2013 - Population immigrée : Type de ménages (`2013-immigrant-population-type-of-households`) — STALE → VERIFIED
+- Adresses géoréférencées non postales (`adresses-georeferencees-non-postales`) — STALE → VERIFIED
+- Agglo - Aires urbaines - Stratégie du PA (`agglo-aires-urbaines-strategie-du-pa`) — STALE → VERIFIED
+- Agglo - Carroyage de population et emplois (`agglo-carroyage-de-population-et-emplois`) — VERIFIED → STALE
+- Agglo - Couverture du sol périmètre par analysis spectrale (basse) (`agglo-couverture-du-sol-perimetre-par-analysis-spectrale-basse`) — VERIFIED → STALE
+- Agglo - Historical Atlas - Burgundy from 888 to 1032 (`agglo-historical-atlas-burgundy-from-888-to-1032`) — VERIFIED → STALE
+- AGGLO - Situation de 1567 à 1601 (`agglo-situation-de-1567-a-1601`) — STALE → VERIFIED
+- AGGLO - Zones franches (`agglo-zones-franches`) — VERIFIED → STALE
+- Aménagements transports collectifs (`amenagements-transports-collectifs`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 200m, 2020-2049 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-200m-2020-2049`) — STALE → VERIFIED
+- Area stradale (`area-stradale`) — STALE → VERIFIED
+- Arrêts transporteurs IdF Mobilités - GPS (`arrets-transporteurs-idf-mobilites-gps`) — VERIFIED → STALE
+- Arrondissements électoraux (`arrondissements-electoraux`) — VERIFIED → STALE
+- Bâtiments et objets classés (`batiments-et-objets-classes`) — VERIFIED → STALE
+- BiblioDIP : Réseau des bibliothèques scolaires (`bibliodip-reseau-des-bibliotheques-scolaires`) — VERIFIED → STALE
+- Bruit routier 2022 - Dépassement des seuils (nuit) (`bruit-routier-2022-depassement-des-seuils-nuit`) — VERIFIED → STALE
+- Budget primitif 2013 de Bordeaux Métropole (`budget-primitif-2013-de-bordeaux-metropole`) — STALE → VERIFIED
+- Budget primitif 2017 de la ville de Bordeaux (`budget-primitif-2017-de-la-ville-de-bordeaux`) — STALE → VERIFIED
+- Carte du risque d'érosion des sols cultivés (`carte-du-risque-derosion-des-sols-cultives`) — VERIFIED → STALE
+- Carte hydrogéologique du canton (`carte-hydrogeologique-du-canton`) — STALE → VERIFIED
+- …and 136 more
+
 ## 2026-12-09
 
 ### State changes (37)

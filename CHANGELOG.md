@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-13
+
+### Removed (1)
+- Quartiers de démocratie locale (`quartiers-de-democratie-locale`)
+
+### State changes (71)
+- Date statistice activitate A.N.C. Iunie 2018 (`activity-statistics-anc-june-2018`) — VERIFIED → STALE
+- Agglo - Mesures mobilité (linéaires) (`agglo-mesures-mobilite-lineaires`) — VERIFIED → STALE
+- AGGLO - Zones franches (`agglo-zones-franches`) — STALE → VERIFIED
+- Агенция за устойчиво енергийно развитие (`ahentsyia-za-ustoychyvo-enerhyyno-razvytye`) — VERIFIED → FAILING
+- Amount of realised payments on the scope of RDP 2014-2020 (`amount-of-realised-payments-on-the-scope-of-rdp-2014-2020`) — VERIFIED → STALE
+- Basement Technical Cadastre (CTSS) - Various points (`basement-technical-cadastre-ctss-various-points`) — VERIFIED → STALE
+- BiblioDIP : Réseau des bibliothèques scolaires (`bibliodip-reseau-des-bibliotheques-scolaires`) — STALE → VERIFIED
+- Bruit routier 2022 - Dépassement des seuils (nuit) (`bruit-routier-2022-depassement-des-seuils-nuit`) — STALE → VERIFIED
+- Cartografía Urbana Vectorial (`cartografia-urbana-vectorial`) — VERIFIED → UNVERIFIED
+- Χάρτης Πλημμύρας 13-11-2020 - Μάλια Ηρακλείου - Δεδομένα Περιστατικού (`chartis-plimmyras-13-11-2020-malia-irakleioy-dedomena-peristatikoy`) — STALE → VERIFIED
+- Comptage du trafic routier (`comptage-du-trafic-routier`) — VERIFIED → STALE
+- Conditional flooding (`conditional-flooding`) — VERIFIED → STALE
+- Conventions de subventions attribuées par la Région Centre-Val de Loire 2022 (`conventions-de-subventions-attribuees-par-la-region-centre-val-de-loire-2022`) — STALE → VERIFIED
+- Courbes de niveau (`courbes-de-niveau`) — STALE → VERIFIED
+- Courbes d'exposition au bruit des aéronefs entre 5 et 6 heures (`courbes-dexposition-au-bruit-des-aeronefs-entre-5-et-6-heures`) — STALE → VERIFIED
+- Débit caractéristique de référence : débit moyen interannuel des cours d'eau en Auvergne-Rhône-Alpes (service WFS) (`debit-caracteristique-de-reference-debit-moyen-interannuel-des-cours-deau-en-auvergne-rhone-alpes-service-wfs`) — FAILING → UNVERIFIED
+- European Central Bank — Investment Funds Balance Sheet Statistics (IVF) (`ecb-investment-funds-balance-sheet-statistics-ivf`) — STALE → VERIFIED
+- Election présidentielle des 10 et 24 avril 2022 - Résultats définitifs du 2nd tour (`election-presidentielle-des-10-et-24-avril-2022-resultats-definitifs-du-2nd-tour`) — VERIFIED → STALE
+- Espaces canins dans les espaces verts de Bordeaux (`espaces-canins-dans-les-espaces-verts-de-bordeaux`) — VERIFIED → STALE
+- Espèces floristiques patrimoniales dans les MNIE sur le Pays de Rennes en 2016 (`especes-floristiques-patrimoniales-dans-les-mnie-sur-le-pays-de-rennes-en-2016`) — STALE → VERIFIED
+- European Funds for Infrastructure, Climate and Environment 2021-2027 by priorities (`european-funds-for-infrastructure-climate-and-environment-2021-2027-by-priorities-1`) — VERIFIED → STALE
+- European Funds for Pomorze Zachodnie 2021-2027 by priorities (`european-funds-for-pomorze-zachodnie-2021-2027-by-priorities-1`) — VERIFIED → STALE
+- Expenditure in Division 926 - Physical education (`expenditure-in-division-926-physical-education`) — VERIFIED → STALE
+- Flood - Return time 100 years (`flood-return-time-100-years`) — VERIFIED → STALE
+- Food and non-alcoholic beverages (`food-and-non-alcoholic-beverages`) — VERIFIED → STALE
+- …and 46 more
+
 ## 2026-12-12
 
 ### Removed (6)

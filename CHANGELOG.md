@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-14
+
+### Removed (1)
+- Eaux usées - Regards de visite - Angers Loire Métropole (`eaux-usees-regards-de-visite-angers-loire-metropole`)
+
+### State changes (64)
+- Date statistice activitate A.N.C. Iunie 2018 (`activity-statistics-anc-june-2018`) — STALE → VERIFIED
+- Agglo - Couverture du sol périmètre par analysis spectrale (basse) (`agglo-couverture-du-sol-perimetre-par-analysis-spectrale-basse`) — STALE → VERIFIED
+- Agglo - Historical Atlas - Burgundy from 888 to 1032 (`agglo-historical-atlas-burgundy-from-888-to-1032`) — STALE → VERIFIED
+- Aménagements transports collectifs (`amenagements-transports-collectifs`) — STALE → VERIFIED
+- Arrêts transporteurs IdF Mobilités - GPS (`arrets-transporteurs-idf-mobilites-gps`) — STALE → VERIFIED
+- Arrondissements électoraux (`arrondissements-electoraux`) — STALE → VERIFIED
+- Carte du risque d'érosion des sols cultivés (`carte-du-risque-derosion-des-sols-cultives`) — STALE → VERIFIED
+- Cartografía Urbana Vectorial (`cartografia-urbana-vectorial`) — UNVERIFIED → VERIFIED
+- Χάρτης Πλημμύρας 13-11-2020 - Μάλια Ηρακλείου - Οδικό Δίκτυο (`chartis-plimmyras-13-11-2020-malia-irakleioy-odiko-diktyo`) — VERIFIED → STALE
+- [Data & Quartiers] Lieux de travail des actifs GPS vers les autres EPCI IdF (`data-quartiers-lieux-de-travail-des-actifs-gps-vers-les-autres-epci-idf`) — STALE → VERIFIED
+- Délibérations (`deliberations`) — STALE → VERIFIED
+- Directorio de empresas y establecimientos con actividad económica en Andalucía (`directorio-de-empresas-y-establecimientos-con-actividad-economica-en-andalucia`) — VERIFIED → UNVERIFIED
+- Dureté du réseau d'eau potable SIG (`durete-du-reseau-deau-potable-sig`) — STALE → VERIFIED
+- Dwelling stocks by type of ownership (`dwelling-stocks-by-type-of-ownership`) — STALE → VERIFIED
+- Dwelling stocks of gmina sold (`dwelling-stocks-of-gmina-sold`) — STALE → VERIFIED
+- European Central Bank — PAY dataflow (`ecb-dataflow-pay`) — VERIFIED → STALE
+- European Central Bank — PCT dataflow (`ecb-dataflow-pct`) — STALE → VERIFIED
+- Edificio (`edificio-21`) — STALE → VERIFIED
+- European Funds for Social Development 2021-2027 by priorities (`european-funds-for-social-development-2021-2027-by-priorities`) — STALE → VERIFIED
+- Expenditure of voivodships budgets - Expenditure on culture and art (`expenditure-of-voivodships-budgets-expenditure-on-culture-and-art`) — STALE → VERIFIED
+- Expenditure total by division (`expenditure-total-by-division`) — STALE → VERIFIED
+- Graphe de la mobilité - Aéroport (`graphe-de-la-mobilite-aeroport`) — VERIFIED → STALE
+- Graphe de la mobilité - Voies navigables (`graphe-de-la-mobilite-voies-navigables`) — VERIFIED → STALE
+- Inventar seturi date deschise MLPDA iunie iulie 2020 (`inventory-open-data-sets-mlpda-june-july-2020`) — STALE → VERIFIED
+- Isolignes conductivité thermique moyenne - sondes 300 m (`isolignes-conductivite-thermique-moyenne-sondes-300-m`) — STALE → VERIFIED
+- …and 39 more
+
 ## 2026-12-13
 
 ### Removed (1)

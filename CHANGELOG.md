@@ -2,6 +2,41 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-15
+
+### Removed (3)
+- Eaux usées - âge des conduites du réseau - Angers Loire Métropole (`eaux-usees-age-des-conduites-du-reseau-angers-loire-metropole`)
+- Eaux usées - stations de dépollution - Angers Loire Métropole (`eaux-usees-stations-de-depollution-angers-loire-metropole`)
+- Eaux usées - stations de pompage - Angers Loire Métropole (`eaux-usees-stations-de-pompage-angers-loire-metropole`)
+
+### State changes (126)
+- Αεροδρόμια - Ελικοδρόμια - Χώροι προσγείωσης ελικοπτέρων Π.Ε. Λασιθίου (`aerodromia-elikodromia-choroi-prosgeiosis-elikopteron-pe-lasithioy`) — VERIFIED → STALE
+- Agglo - Aires urbaines - Stratégie du PA (`agglo-aires-urbaines-strategie-du-pa`) — VERIFIED → STALE
+- Agglo - Carroyage de population et emplois (`agglo-carroyage-de-population-et-emplois`) — STALE → VERIFIED
+- Agglo - Station d'autopartage (`agglo-station-dautopartage`) — VERIFIED → STALE
+- Агенция за устойчиво енергийно развитие (`ahentsyia-za-ustoychyvo-enerhyyno-razvytye`) — FAILING → VERIFIED
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Χανίων (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-chanion`) — VERIFIED → STALE
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Ρεθύμνου (πολυγωνικό) (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-rethymnoy-polygoniko`) — VERIFIED → STALE
+- Απαλλοτριώσεις Επαρχιακού Οδικού Δικτύου Π.Ε. Χανίων (`apallotrioseis-eparchiakoy-odikoy-diktyoy-pe-chanion-1`) — VERIFIED → STALE
+- Αρχαιολογικοί Χώροι (`archaiologikoi-choroi`) — VERIFIED → STALE
+- Αρχαιολογικοί χώροι Π.Ε. Ηρακλείου (`archaiologikoi-choroi-pe-irakleioy`) — VERIFIED → STALE
+- Bâtiments et objets classés (`batiments-et-objets-classes`) — STALE → VERIFIED
+- Bien-fonds d'arbres d'ornements (`bien-fonds-darbres-dornements`) — STALE → VERIFIED
+- Budgets (`budgets`) — STALE → VERIFIED
+- Χάρτης Πλημμύρας 13-11-2020 - Μάλια Ηρακλείου - Υδρογραφία (Γραμμές) (`chartis-plimmyras-13-11-2020-malia-irakleioy-ydrografia-grammes`) — VERIFIED → STALE
+- Χώροι απόθεσης απορριμάτων - μπαζών Π.Ε. Ηρακλείου (`choroi-apothesis-aporrimaton-mpazon-pe-irakleioy-1`) — VERIFIED → STALE
+- Χώροι εναπόθεσης μπαζών Π.Ε. Ρεθύμνου (`choroi-enapothesis-mpazon-pe-rethymnoy`) — VERIFIED → STALE
+- Χώροι κατασκηνώσεων Π.Ε. Χανίων (`choroi-kataskinoseon-pe-chanion`) — VERIFIED → STALE
+- Χώροι κατασκηνώσεων Π.Ε. Ηρακλείου (`choroi-kataskinoseon-pe-irakleioy-1`) — VERIFIED → STALE
+- Comptage du trafic routier (`comptage-du-trafic-routier`) — STALE → VERIFIED
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — VERIFIED → UNVERIFIED
+- Corridors pour le déplacement de la grande faune (`corridors-pour-le-deplacement-de-la-grande-faune`) — VERIFIED → STALE
+- Couverture du sol selon classification OTEMO (`couverture-du-sol-selon-classification-otemo`) — VERIFIED → STALE
+- Débit caractéristique de référence : débit moyen interannuel des cours d'eau en Auvergne-Rhône-Alpes (service WFS) (`debit-caracteristique-de-reference-debit-moyen-interannuel-des-cours-deau-en-auvergne-rhone-alpes-service-wfs`) — UNVERIFIED → FAILING
+- Δεξαμενές Π.Ε. Λασιθίου (`dexamenes-pe-lasithioy`) — VERIFIED → STALE
+- Directorio de empresas y establecimientos con actividad económica en Andalucía (`directorio-de-empresas-y-establecimientos-con-actividad-economica-en-andalucia`) — UNVERIFIED → VERIFIED
+- …and 101 more
+
 ## 2026-12-14
 
 ### Removed (1)

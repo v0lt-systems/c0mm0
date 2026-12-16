@@ -2,6 +2,41 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-16
+
+### Removed (3)
+- Borne de puisage client - Angers Loire Métropole (`borne-de-puisage-client-angers-loire-metropole`)
+- Eaux usées - Réseau de collecte - Angers Loire Métropole (`eaux-usees-reseau-de-collecte-angers-loire-metropole`)
+- [Obsolète]Rémi - points arrêt routiers sur les lignes régulières (`obsoleteremi-points-arret-routiers-sur-les-lignes-regulieres`)
+
+### State changes (28)
+- Agendas participatifs des sorties en Occitanie (`agendas-participatifs-des-sorties-en-occitanie`) — VERIFIED → STALE
+- Agglo - Interfaces multimodales - Stratégie du Projet d'agglomération (`agglo-interfaces-multimodales-strategie-du-projet-dagglomeration`) — VERIFIED → STALE
+- [Archive]Emploi au lieu de travail 2018 selon la profession en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2018-selon-la-profession-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- Basement Technical Cadastre (CTSS) - Various points (`basement-technical-cadastre-ctss-various-points`) — STALE → VERIFIED
+- data download service (WFS) from: Status of accessibility procedures in the municipalities and EPCI of the Territory of Belfort (`data-download-service-wfs-from-status-of-accessibility-procedures-in-the-municipalities-and-epci-of-the-territory-of-belfort`) — FAILING → UNVERIFIED
+- European Central Bank — PDD dataflow (`ecb-dataflow-pdd`) — VERIFIED → STALE
+- European Central Bank — PTT dataflow (`ecb-dataflow-ptt`) — VERIFIED → STALE
+- European Central Bank — Investment Funds Balance Sheet Statistics (IVF) (`ecb-investment-funds-balance-sheet-statistics-ivf`) — VERIFIED → STALE
+- Espaces canins dans les espaces verts de Bordeaux (`espaces-canins-dans-les-espaces-verts-de-bordeaux`) — STALE → VERIFIED
+- Estadísticas de Población de Andalucía Basadas en Registros Administrativos (EPABRA) (`estadisticas-de-poblacion-de-andalucia-basadas-en-registros-administrativos-epabra`) — VERIFIED → UNVERIFIED
+- Gas supply system by economic sectors (`gas-supply-system-by-economic-sectors`) — VERIFIED → STALE
+- Heating system management - Cubic volume of buildings with central heating by location (`heating-system-management-cubic-volume-of-buildings-with-central-heating-by-location`) — STALE → VERIFIED
+- IMAD - Zone de maintien à domicile (`imad-zone-de-maintien-a-domicile`) — STALE → VERIFIED
+- Inventaire fédéral de la végétation des zones alluviales (`inventaire-federal-de-la-vegetation-des-zones-alluviales`) — VERIFIED → STALE
+- Inventaire régional du patrimoine géologique de Auvergne-Rhône-Alpes - Sites surfaciques (service WFS) (`inventaire-regional-du-patrimoine-geologique-de-auvergne-rhone-alpes-sites-surfaciques-service-wfs`) — UNVERIFIED → FAILING
+- iNVENTAR SETURI DATE DESCHISE INSTITUTII IN SUBORDINEA/IN COORDONAREA/SUB AUTORITATEA MDRAP, sept-oct. 2018 (`inventary-data-sets-open-institutions-in-subordinein-coordinationunder-mdrap-authority-sept-oct-2018`) — VERIFIED → STALE
+- Lignes de bus de Grand Paris Seine Ouest (`lignes-de-bus-de-grand-paris-seine-ouest`) — STALE → VERIFIED
+- Mapa electoral municipal de la Comunitat Valenciana: Partidos gobernantes al inicio legislatura (`mapa-electoral-municipal-de-la-comunitat-valenciana-partidos-gobernantes-al-inicio-legislatura`) — UNVERIFIED → VERIFIED
+- Inventar seturi date deschise MLPDA septembrie 2020 (`mlpda-open-data-sets-inventory-september-2020`) — VERIFIED → STALE
+- Ortofoto de 2007 de la franja costera valenciana en RGB y de 10 cm de resolución (`ortofoto-de-2007-de-la-franja-costera-valenciana-en-rgb-y-de-10-cm-de-resolucion`) — UNVERIFIED → VERIFIED
+- Ortofoto de 2009 de la franja costera valenciana en RGB y de 10 cm de resolución (`ortofoto-de-2009-de-la-franja-costera-valenciana-en-rgb-y-de-10-cm-de-resolucion`) — UNVERIFIED → VERIFIED
+- Ortoimágenes de Bizkaia del año 1983 (`ortoimagenes-de-bizkaia-del-ano-1983`) — UNVERIFIED → VERIFIED
+- Pôle économique (`pole-economique`) — VERIFIED → STALE
+- Qualité des eaux - Macrofaune benthique - Dernière campagne (`qualite-des-eaux-macrofaune-benthique-derniere-campagne`) — STALE → VERIFIED
+- Réseau TPG - Mats (`reseau-tpg-mats`) — STALE → VERIFIED
+- …and 3 more
+
 ## 2026-12-15
 
 ### Removed (3)

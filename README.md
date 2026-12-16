@@ -11,9 +11,9 @@ catalog.
 <!-- stats:start -->
 | | |
 |---|---|
-| Snapshot | 2026-12-15 |
-| Entries | 13816 |
-| API | 10281 |
+| Snapshot | 2026-12-16 |
+| Entries | 13813 |
+| API | 10278 |
 | DATASET | 3535 |
 | Verified | 13120 |
 | Countries | 34 |

@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-17
+
+### Removed (1)
+- Ecoles maternelles - Secteurs scolaires à Issy-les-Moulineaux (`ecoles-maternelles-secteurs-scolaires-a-issy-les-moulineaux`)
+
+### State changes (82)
+- Date statistice activitate A.N.C. Iunie 2018 (`activity-statistics-anc-june-2018`) — VERIFIED → STALE
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — VERIFIED → STALE
+- Affluence des structures d'Issy-les-Moulineaux avec suivi de l'affluence (`affluence-des-structures-dissy-les-moulineaux-avec-suivi-de-laffluence`) — VERIFIED → STALE
+- Agendas participatifs des sorties en Occitanie (`agendas-participatifs-des-sorties-en-occitanie`) — STALE → VERIFIED
+- Amount of realised payments on the scope of RDP 2014-2020 (`amount-of-realised-payments-on-the-scope-of-rdp-2014-2020`) — STALE → VERIFIED
+- Area stradale (`area-stradale-28`) — VERIFIED → STALE
+- Bruit 2022 - Zones exposées au bruit routier (jour, soir, nuit) (`bruit-2022-zones-exposees-au-bruit-routier-jour-soir-nuit`) — VERIFIED → STALE
+- Cartes historiques de la ceinture verte (`cartes-historiques-de-la-ceinture-verte`) — VERIFIED → STALE
+- Χώροι καταφυγής Π.Ε. Ηρακλείου (`choroi-katafygis-pe-irakleioy-1`) — VERIFIED → STALE
+- Collecte des bio-déchets sur les marchés alimentaires (expérimentation) (`collecte-des-bio-dechets-sur-les-marches-alimentaires-experimentation`) — VERIFIED → STALE
+- Compte Administratif 2022 de Bordeaux Métropole (`compte-administratif-2022-de-bordeaux-metropole`) — VERIFIED → STALE
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — UNVERIFIED → VERIFIED
+- Contours géographiques des EPCI 2017 de la Région Centre Val-de Loire (`contours-geographiques-des-epci-2017-de-la-region-centre-val-de-loire`) — VERIFIED → STALE
+- data download service (WFS) from: Status of accessibility procedures in the municipalities and EPCI of the Territory of Belfort (`data-download-service-wfs-from-status-of-accessibility-procedures-in-the-municipalities-and-epci-of-the-territory-of-belfort`) — UNVERIFIED → FAILING
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia`) — VERIFIED → FAILING
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia-1`) — VERIFIED → FAILING
+- Démographie des entreprises France 2012 (`demographie-des-entreprises-france-2012-1`) — VERIFIED → STALE
+- Document d'urbanisme (PLUi) (`document-durbanisme-plui`) — VERIFIED → STALE
+- Données relatives aux reports d'échéances fiscales accordés dans le cadre de l’épidémie de COVID-19 en Région Centre-Val de Loire (`donnees-relatives-aux-reports-decheances-fiscales-accordes-dans-le-cadre-de-lepidemie-de-covid-19-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- European Central Bank — PAY dataflow (`ecb-dataflow-pay`) — STALE → VERIFIED
+- European Central Bank — PMC dataflow (`ecb-dataflow-pmc`) — VERIFIED → STALE
+- European Central Bank — PPC dataflow (`ecb-dataflow-ppc`) — VERIFIED → STALE
+- European Central Bank — Trade weights (WTS) (`ecb-trade-weights-wts`) — STALE → VERIFIED
+- Edificio (`edificio`) — STALE → VERIFIED
+- Edificio (`edificio-21`) — VERIFIED → STALE
+- …and 57 more
+
 ## 2026-12-16
 
 ### Removed (3)

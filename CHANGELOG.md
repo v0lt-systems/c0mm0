@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-18
+
+### Removed (1)
+- [Obsolète]Rémi - itinéraires réguliers du réseau de transport régional Rémi (`obsoleteremi-itineraires-reguliers-du-reseau-de-transport-regional-remi`)
+
+### State changes (127)
+- Date statistice activitate A.N.C. Iunie 2018 (`activity-statistics-anc-june-2018`) — STALE → VERIFIED
+- Agglo - Atlas culturel transfrontalier (`agglo-atlas-culturel-transfrontalier`) — VERIFIED → STALE
+- AGGLO - Divisions administratives au milieu du XVIIIè siècle (`agglo-divisions-administratives-au-milieu-du-xviiie-siecle`) — VERIFIED → STALE
+- Agglo - Station d'autopartage (`agglo-station-dautopartage`) — STALE → VERIFIED
+- Antennes relais et dossiers d'information mairie (`antennes-relais-et-dossiers-dinformation-mairie`) — VERIFIED → STALE
+- AU.Maritima enheter - nedladdningstjänst (`aumaritima-enheter-nedladdningstjanst`) — VERIFIED → STALE
+- AU.Maritima enheter - visningstjänst (`aumaritima-enheter-visningstjanst`) — VERIFIED → STALE
+- Cadastre forestier (`cadastre-forestier`) — VERIFIED → STALE
+- Comunidades Marinas de las provincias de Alicante y Valencia (2006-2007) (`comunidades-marinas-de-las-provincias-de-alicante-y-valencia-2006-2007-1`) — VERIFIED → UNVERIFIED
+- Courbes de niveaux Montigny le Bx - CA Saint-Quentin-en-Yvelines (`courbes-de-niveaux-montigny-le-bx-ca-saint-quentin-en-yvelines`) — VERIFIED → STALE
+- Couverture du sol selon classification OTEMO (`couverture-du-sol-selon-classification-otemo`) — STALE → VERIFIED
+- Delimitaciones territoriales (`delimitaciones-territoriales`) — VERIFIED → UNVERIFIED
+- Διάγραμμα Οριοθέτησης Οικισμού Γούρνες 3 (`diagramma-oriothetisis-oikismoy-goyrnes-3`) — VERIFIED → STALE
+- Domaine routier - Par objet niveau I en dessous du sol (`domaine-routier-par-objet-niveau-i-en-dessous-du-sol`) — VERIFIED → STALE
+- Dwellings of gmina in which there was a change of tenant (`dwellings-of-gmina-in-which-there-was-a-change-of-tenant`) — VERIFIED → STALE
+- European Central Bank — PCT dataflow (`ecb-dataflow-pct`) — VERIFIED → STALE
+- European Central Bank — PMC dataflow (`ecb-dataflow-pmc`) — STALE → VERIFIED
+- Enclos à sapins à Issy-les-Moulineaux (`enclos-a-sapins-a-issy-les-moulineaux`) — VERIFIED → STALE
+- Estadísticas longitudinales de biografías reproductivas en Andalucía (`estadisticas-longitudinales-de-biografias-reproductivas-en-andalucia`) — VERIFIED → UNVERIFIED
+- Formation professionnelle (`formation-professionnelle`) — STALE → VERIFIED
+- Indicateur France Mobile - État et historique des déploiements DCC et 4G fixe (`france-mobile-indicator-status-and-history-of-fixed-dcc-and-4g-deployments`) — STALE → VERIFIED
+- Graphe de la mobilité - Aéroport (`graphe-de-la-mobilite-aeroport`) — STALE → VERIFIED
+- Graphe de la mobilité - Quai de gare (`graphe-de-la-mobilite-quai-de-gare`) — VERIFIED → STALE
+- Graphe de la mobilité - Voies navigables (`graphe-de-la-mobilite-voies-navigables`) — STALE → VERIFIED
+- Instalaciones aeronáuticas de la Comunitat Valenciana (`instalaciones-aeronauticas-de-la-comunitat-valenciana-1`) — UNVERIFIED → VERIFIED
+- …and 102 more
+
 ## 2026-12-17
 
 ### Removed (1)

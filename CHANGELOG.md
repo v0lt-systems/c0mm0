@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-19
+
+### State changes (135)
+- Αεροδρόμια - Ελικοδρόμια - Χώροι προσγείωσης ελικοπτέρων Π.Ε. Λασιθίου (`aerodromia-elikodromia-choroi-prosgeiosis-elikopteron-pe-lasithioy`) — STALE → VERIFIED
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — STALE → VERIFIED
+- Affluence des structures d'Issy-les-Moulineaux avec suivi de l'affluence (`affluence-des-structures-dissy-les-moulineaux-avec-suivi-de-laffluence`) — STALE → VERIFIED
+- Agglo - Aires urbaines - Stratégie du PA (`agglo-aires-urbaines-strategie-du-pa`) — STALE → VERIFIED
+- Agglo - Interfaces multimodales - Stratégie du Projet d'agglomération (`agglo-interfaces-multimodales-strategie-du-projet-dagglomeration`) — STALE → VERIFIED
+- AGGLO - Situation de 1567 à 1601 (`agglo-situation-de-1567-a-1601`) — VERIFIED → STALE
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Χανίων (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-chanion`) — STALE → VERIFIED
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Ρεθύμνου (πολυγωνικό) (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-rethymnoy-polygoniko`) — STALE → VERIFIED
+- Απαλλοτριώσεις Επαρχιακού Οδικού Δικτύου Π.Ε. Χανίων (`apallotrioseis-eparchiakoy-odikoy-diktyoy-pe-chanion-1`) — STALE → VERIFIED
+- Arbres engagés en MAEC / CAB / MAB en Bretagne (confirmation d’engagement de la campagne PAC 2022) (`arbres-engages-en-maec-cab-mab-en-bretagne-confirmation-dengagement-de-la-campagne-pac-2022`) — VERIFIED → STALE
+- Αρχαιολογικοί Χώροι (`archaiologikoi-choroi`) — STALE → VERIFIED
+- Αρχαιολογικοί χώροι Π.Ε. Ηρακλείου (`archaiologikoi-choroi-pe-irakleioy`) — STALE → VERIFIED
+- [Archive]Emploi au lieu de travail 2018 selon la profession en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2018-selon-la-profession-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Arrondissements électoraux (`arrondissements-electoraux`) — VERIFIED → STALE
+- Budget Primitif 2018 Toulouse Métrople (`budget-primitif-2018-toulouse-metrople`) — VERIFIED → STALE
+- Cartografía 1:5000 (BTB 1:5000), máxima actualidad, de Bizkaia (`cartografia-15000-btb-15000-maxima-actualidad-de-bizkaia`) — VERIFIED → UNVERIFIED
+- Cartografía Urbana Vectorial (`cartografia-urbana-vectorial`) — VERIFIED → UNVERIFIED
+- Χάρτης Πλημμύρας 13-11-2020 - Μάλια Ηρακλείου - Οδικό Δίκτυο (`chartis-plimmyras-13-11-2020-malia-irakleioy-odiko-diktyo`) — STALE → VERIFIED
+- Χάρτης Πλημμύρας 13-11-2020 - Μάλια Ηρακλείου - Υδρογραφία (Γραμμές) (`chartis-plimmyras-13-11-2020-malia-irakleioy-ydrografia-grammes`) — STALE → VERIFIED
+- Χώροι απόθεσης απορριμάτων - μπαζών Π.Ε. Ηρακλείου (`choroi-apothesis-aporrimaton-mpazon-pe-irakleioy-1`) — STALE → VERIFIED
+- Χώροι εναπόθεσης μπαζών Π.Ε. Ρεθύμνου (`choroi-enapothesis-mpazon-pe-rethymnoy`) — STALE → VERIFIED
+- Χώροι κατασκηνώσεων Π.Ε. Χανίων (`choroi-kataskinoseon-pe-chanion`) — STALE → VERIFIED
+- Χώροι κατασκηνώσεων Π.Ε. Ηρακλείου (`choroi-kataskinoseon-pe-irakleioy-1`) — STALE → VERIFIED
+- Commentaires sur les zones indicatives de dangers (`commentaires-sur-les-zones-indicatives-de-dangers`) — STALE → VERIFIED
+- Communes des EPCI de la Région Centre-Val de Loire en 2020 (`communes-des-epci-de-la-region-centre-val-de-loire-en-2020`) — VERIFIED → STALE
+- …and 110 more
+
 ## 2026-12-18
 
 ### Removed (1)

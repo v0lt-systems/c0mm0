@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-20
+
+### State changes (146)
+- Abris voyageurs et mobilier publicitaire (Territoires Marseille Provence, Martigues, Aubagne) (`abris-voyageurs-et-mobilier-publicitaire-territoires-marseille-provence-martigues-aubagne`) — VERIFIED → STALE
+- Accès aux îles de loisirs d’Île-de-France (`acces-aux-iles-de-loisirs-dile-de-france`) — VERIFIED → STALE
+- Accidents corporels de la circulation de 2019 à 2024 (incluant les caractéristiques des lieux) (`accidents-corporels-de-la-circulation-de-2019-a-2024-incluant-les-caracteristiques-des-lieux`) — VERIFIED → STALE
+- Activité des crématoriums des dix dernières années (`activite-des-crematoriums-des-dix-dernieres-annees`) — VERIFIED → STALE
+- Annuaire de l’accessibilité des cabinets médicaux et paramédicaux (`annuaire-de-laccessibilite-des-cabinets-medicaux-et-paramedicaux`) — VERIFIED → STALE
+- Annuaire et localisation des professionnels de santé en Île-de-France (`annuaire-et-localisation-des-professionnels-de-sante-en-ile-de-france`) — VERIFIED → STALE
+- Avis et conseils CADA-Conseil régional Centre-Val de Loire (`avis-et-conseils-cada-conseil-regional-centre-val-de-loire`) — VERIFIED → STALE
+- Base Cartográfica de Andalucía 1:10.000 (BCA10) (`base-cartografica-de-andalucia-110000-bca10`) — VERIFIED → UNVERIFIED
+- Base permanente des équipements 2016 : commerce (`base-permanente-des-equipements-2016-commerce`) — VERIFIED → STALE
+- Base permanente des équipements 2021 : enseignement supérieur, formation et services de l'éducation (`base-permanente-des-equipements-2021-enseignement-superieur-formation-et-services-de-leducation`) — VERIFIED → STALE
+- Base SIRENE V3 consolidée sur l'Eurométropole de Strasbourg (`base-sirene-v3-consolidee-sur-leurometropole-de-strasbourg`) — VERIFIED → STALE
+- Bâtiments et objets classés (`batiments-et-objets-classes`) — VERIFIED → STALE
+- Bâtiments principaux des îles de loisirs d’Île-de-France (`batiments-principaux-des-iles-de-loisirs-dile-de-france`) — VERIFIED → STALE
+- Bruit 2022 - Zones exposées au bruit routier (jour, soir, nuit) (`bruit-2022-zones-exposees-au-bruit-routier-jour-soir-nuit`) — STALE → VERIFIED
+- Bruit aérien - Zones où les valeurs limites sont dépassées, sur 24h (indicateur Lden) (`bruit-aerien-zones-ou-les-valeurs-limites-sont-depassees-sur-24h-indicateur-lden`) — VERIFIED → STALE
+- Carte des pharmacies de Paris (`carte-des-pharmacies-de-paris`) — VERIFIED → STALE
+- Cartes historiques de la ceinture verte (`cartes-historiques-de-la-ceinture-verte`) — STALE → VERIFIED
+- Cartografía 1:5000 (BTB 1:5000), máxima actualidad, de Bizkaia (`cartografia-15000-btb-15000-maxima-actualidad-de-bizkaia`) — UNVERIFIED → VERIFIED
+- Cartografía Urbana Vectorial (`cartografia-urbana-vectorial`) — UNVERIFIED → VERIFIED
+- Χώροι καταφυγής Π.Ε. Ηρακλείου (`choroi-katafygis-pe-irakleioy-1`) — STALE → VERIFIED
+- Cimitero via Cassia (`cimitero-via-cassia`) — UNVERIFIED → VERIFIED
+- Cinematographic establishments (`cinematographic-establishments-1`) — VERIFIED → STALE
+- Clasificación del grado de urbanización (`clasificacion-del-grado-de-urbanizacion`) — VERIFIED → UNVERIFIED
+- Codes postaux des communes membres (`codes-postaux-des-communes-membres`) — VERIFIED → STALE
+- Collecte des bio-déchets sur les marchés alimentaires (expérimentation) (`collecte-des-bio-dechets-sur-les-marches-alimentaires-experimentation`) — STALE → VERIFIED
+- …and 121 more
+
 ## 2026-12-19
 
 ### State changes (135)

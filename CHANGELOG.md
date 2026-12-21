@@ -2,6 +2,40 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-21
+
+### Removed (2)
+- Emprises de gestion des parcs et jardins  - Hauts-de-Seine (`emprises-de-gestion-des-parcs-et-jardins-hauts-de-seine`)
+- Prix des carburants - J-7 (`prix-des-carburants-j-7`)
+
+### State changes (493)
+- Actions Educatives conduites dans les lycées publics et privés des Pays de la Loire (`actions-educatives-conduites-dans-les-lycees-publics-et-prives-des-pays-de-la-loire`) — VERIFIED → STALE
+- Actions éducatives dans les lycées en 2012-2013 (`actions-educatives-dans-les-lycees-en-2012-2013`) — VERIFIED → STALE
+- Activités des îles de loisirs (`activites-des-iles-de-loisirs`) — VERIFIED → STALE
+- Agenda Chants dans les jardins des Pays de la Loire [ Open Agenda ] (`agenda-chants-dans-les-jardins-des-pays-de-la-loire-open-agenda`) — VERIFIED → STALE
+- Agenda Pays de la Loire Grandeur Nature [ Open Agenda ] (`agenda-pays-de-la-loire-grandeur-nature-open-agenda`) — VERIFIED → STALE
+- Agglo - Atlas culturel transfrontalier (`agglo-atlas-culturel-transfrontalier`) — STALE → VERIFIED
+- AGGLO - Divisions administratives au milieu du XVIIIè siècle (`agglo-divisions-administratives-au-milieu-du-xviiie-siecle`) — STALE → VERIFIED
+- Agglo - Mesures mobilité (linéaires) (`agglo-mesures-mobilite-lineaires`) — STALE → VERIFIED
+- Agglo - Mesures mobilité (surfaciques) (`agglo-mesures-mobilite-surfaciques`) — VERIFIED → STALE
+- Agriculture urbaine à Issy-les-Moulineaux (`agriculture-urbaine-a-issy-les-moulineaux`) — VERIFIED → STALE
+- Aide à l'équipement des formations post-bac 2012-2013 (`aide-a-lequipement-des-formations-post-bac-2012-2013`) — VERIFIED → STALE
+- Aides et appels à projets de la Région (`aides-et-appels-a-projets-de-la-region`) — VERIFIED → STALE
+- Aides Régionales aux Economies d'Energie pour les Particuliers (AREEP) (`aides-regionales-aux-economies-denergie-pour-les-particuliers-areep`) — VERIFIED → STALE
+- Aires et produits AOC/AOP et IGP - Bretagne (`aires-et-produits-aocaop-et-igp-bretagne`) — VERIFIED → STALE
+- Aménagements cyclables en Pays de la Loire (`amenagements-cyclables-en-pays-de-la-loire`) — VERIFIED → STALE
+- AM.Naturvårdsavtal upprättade av Skogsstyrelsen.ATOM (`amnaturvardsavtal-upprattade-av-skogsstyrelsenatom`) — VERIFIED → STALE
+- Analyses d'eau - 2022 - Production (`analyses-deau-2022-production`) — VERIFIED → STALE
+- Annuaire de l'éducation de la région Bretagne (`annuaire-de-leducation-de-la-region-bretagne`) — VERIFIED → STALE
+- Annuaire des administrations (`annuaire-des-administrations`) — VERIFIED → STALE
+- Annuaire des élu·e·s 2015-2021 (`annuaire-des-elues-2015-2021`) — VERIFIED → STALE
+- Annuaire des membres du CESER de Bretagne (`annuaire-des-membres-du-ceser-de-bretagne`) — VERIFIED → STALE
+- Annuaire des membres du Conseil culturel de Bretagne (`annuaire-des-membres-du-conseil-culturel-de-bretagne`) — VERIFIED → STALE
+- Annuaire des prestataires privés de collecte des déchets (`annuaire-des-prestataires-prives-de-collecte-des-dechets`) — VERIFIED → STALE
+- Antennes relais et dossiers d'information mairie (`antennes-relais-et-dossiers-dinformation-mairie`) — STALE → VERIFIED
+- API Parkings Rennes Métropole (`api-parkings-rennes-metropole`) — VERIFIED → STALE
+- …and 468 more
+
 ## 2026-12-20
 
 ### State changes (146)

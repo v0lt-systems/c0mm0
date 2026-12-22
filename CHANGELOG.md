@@ -2,6 +2,43 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-22
+
+### Removed (5)
+- Hébergements collectifs classés (`hebergements-collectifs-classes`)
+- Horaires théoriques des transports Aleop car et bateau (`horaires-theoriques-des-transports-aleop-car-et-bateau`)
+- Kjøttkontroll historikk API PM (`kjttkontroll-historikk-api-pm`)
+- [Obsolète] Rémi - points arrêt routiers sur les lignes scolaires (`obsolete-remi-points-arret-routiers-sur-les-lignes-scolaires`)
+- [Obsolète]Rémi - itinéraires scolaires du réseau (`obsoleteremi-itineraires-scolaires-du-reseau`)
+
+### State changes (190)
+- Abris voyageurs et mobilier publicitaire (Territoires Marseille Provence, Martigues, Aubagne) (`abris-voyageurs-et-mobilier-publicitaire-territoires-marseille-provence-martigues-aubagne`) — STALE → VERIFIED
+- Actions Educatives conduites dans les lycées publics et privés des Pays de la Loire (`actions-educatives-conduites-dans-les-lycees-publics-et-prives-des-pays-de-la-loire`) — STALE → VERIFIED
+- Activité des crématoriums des dix dernières années (`activite-des-crematoriums-des-dix-dernieres-annees`) — STALE → VERIFIED
+- Agenda Chants dans les jardins des Pays de la Loire [ Open Agenda ] (`agenda-chants-dans-les-jardins-des-pays-de-la-loire-open-agenda`) — STALE → VERIFIED
+- Agenda Pays de la Loire Grandeur Nature [ Open Agenda ] (`agenda-pays-de-la-loire-grandeur-nature-open-agenda`) — STALE → VERIFIED
+- AGGLO - Situation de 1567 à 1601 (`agglo-situation-de-1567-a-1601`) — STALE → VERIFIED
+- Aides Régionales aux Economies d'Energie pour les Particuliers (AREEP) (`aides-regionales-aux-economies-denergie-pour-les-particuliers-areep`) — STALE → VERIFIED
+- Aires et produits AOC/AOP et IGP - Bretagne (`aires-et-produits-aocaop-et-igp-bretagne`) — STALE → VERIFIED
+- Alimentation et produits locaux GPS - 2024 (`alimentation-et-produits-locaux-gps-2024`) — VERIFIED → STALE
+- Aménagements cyclables en Pays de la Loire (`amenagements-cyclables-en-pays-de-la-loire`) — STALE → VERIFIED
+- AM.Naturvårdsavtal upprättade av Skogsstyrelsen.ATOM (`amnaturvardsavtal-upprattade-av-skogsstyrelsenatom`) — STALE → VERIFIED
+- Annuaire de l'éducation de la région Bretagne (`annuaire-de-leducation-de-la-region-bretagne`) — STALE → VERIFIED
+- Annuaire des administrations (`annuaire-des-administrations`) — STALE → VERIFIED
+- Annuaire des élu·e·s 2015-2021 (`annuaire-des-elues-2015-2021`) — STALE → VERIFIED
+- Annuaire des membres du CESER de Bretagne (`annuaire-des-membres-du-ceser-de-bretagne`) — STALE → VERIFIED
+- Annuaire des membres du Conseil culturel de Bretagne (`annuaire-des-membres-du-conseil-culturel-de-bretagne`) — STALE → VERIFIED
+- Annuaire des prestataires privés de collecte des déchets (`annuaire-des-prestataires-prives-de-collecte-des-dechets`) — STALE → VERIFIED
+- Ar bus - Landerneau-Daoulas, Transport (`ar-bus-landerneau-daoulas-transport`) — STALE → VERIFIED
+- Archives régionales des Pays de la Loire - Entrées d'archives (`archives-regionales-des-pays-de-la-loire-entrees-darchives`) — STALE → VERIFIED
+- Assainissement collectif - Indicateurs de performance (`assainissement-collectif-indicateurs-de-performance`) — STALE → VERIFIED
+- Base Permanente des Equipements géolocalisée - Pays de la Loire (`base-permanente-des-equipements-geolocalisee-pays-de-la-loire`) — STALE → VERIFIED
+- ( BASIAS ) Inventaire historique de sites industriels et activités de service en Pays de la Loire (`basias-inventaire-historique-de-sites-industriels-et-activites-de-service-en-pays-de-la-loire`) — STALE → VERIFIED
+- Bassin d'éducation et de formation en Bretagne (`bassin-deducation-et-de-formation-en-bretagne`) — STALE → VERIFIED
+- Bordures des cours d'eau du SAGE estuaire de la Loire (`bordures-des-cours-deau-du-sage-estuaire-de-la-loire`) — STALE → VERIFIED
+- Breizhgo 35 - Expérimentation (`breizhgo-35-experimentation`) — STALE → VERIFIED
+- …and 165 more
+
 ## 2026-12-21
 
 ### Removed (2)

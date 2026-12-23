@@ -11,11 +11,11 @@ catalog.
 <!-- stats:start -->
 | | |
 |---|---|
-| Snapshot | 2026-12-22 |
-| Entries | 13804 |
-| API | 10269 |
-| DATASET | 3535 |
-| Verified | 12805 |
+| Snapshot | 2026-12-23 |
+| Entries | 13779 |
+| API | 10262 |
+| DATASET | 3517 |
+| Verified | 12892 |
 | Countries | 34 |
 <!-- stats:end -->
 

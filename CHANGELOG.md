@@ -2,6 +2,63 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-23
+
+### Removed (25)
+- Arrêts, horaires et circuits des lignes Oleane (GTFS - Les Sables d'Olonne Agglomération) (`arrets-horaires-et-circuits-des-lignes-oleane-gtfs-les-sables-dolonne-agglomeration`)
+- Base Hydrographie : Cours d'eau (`base-hydrographie-cours-deau`)
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia`)
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia-1`)
+- Entities of the public sector (`entities-of-the-public-sector`)
+- Entities of the public sector (`entities-of-the-public-sector-1`)
+- General subdirections of the institutional public sector (`general-subdirections-of-the-institutional-public-sector`)
+- General subdirections of the institutional public sector (`general-subdirections-of-the-institutional-public-sector-1`)
+- Installations pouvant présenter des dangers ou des nuisances (ICPE) (`installations-pouvant-presenter-des-dangers-ou-des-nuisances-icpe`)
+- Institutional public sector units assimilated to general management (`institutional-public-sector-units-assimilated-to-general-management`)
+- Institutional public sector units assimilated to general secretariat (`institutional-public-sector-units-assimilated-to-general-secretariat`)
+- Legal nature public sector entities (`legal-nature-public-sector-entities`)
+- Liste des sites 2G/3G/4G/5G (T4 2022) (`liste-des-sites-2g3g4g5g-t4-2022`)
+- Localisation des sites de baignades (2012) (`localisation-des-sites-de-baignades-2012`)
+- National Statistics Postcode Lookup Camden (`national-statistics-postcode-lookup-camden`)
+- National Statistics Postcode Lookup Camden (`national-statistics-postcode-lookup-camden-1`)
+- National Statistics Postcode Lookup UK (`national-statistics-postcode-lookup-uk`)
+- National Statistics Postcode Lookup UK (`national-statistics-postcode-lookup-uk-1`)
+- [Obsolète]Rémi - itinéraires du réseau de transport régional Rémi (`obsoleteremi-itineraires-du-reseau-de-transport-regional-remi`)
+- Official Record of Sports Professionals in Catalonia (`official-record-of-sports-professionals-in-catalonia`)
+- Official register of suppliers of plant material (ROEPMV) (`official-register-of-suppliers-of-plant-material-roepmv`)
+- Official register of suppliers of plant material (ROEPMV) (`official-register-of-suppliers-of-plant-material-roepmv-1`)
+- Public sector registry of the Government of Catalonia. Generic data (`public-sector-registry-of-the-government-of-catalonia-generic-data`)
+- Public sector registry of the Government of Catalonia. Participants (`public-sector-registry-of-the-government-of-catalonia-participants`)
+- Revenus et pauvreté des ménages en 2017, par commune (`revenus-et-pauvrete-des-menages-en-2017-par-commune`)
+
+### State changes (197)
+- Accès aux îles de loisirs d’Île-de-France (`acces-aux-iles-de-loisirs-dile-de-france`) — STALE → VERIFIED
+- Aires de camping-car en Région Centre-Val de Loire (`aires-de-camping-car-en-region-centre-val-de-loire`) — VERIFIED → STALE
+- Aktuelle Wärmeversorgung - kommunale Wärmeplanung Hamburg (`aktuelle-warmeversorgung-kommunale-warmeplanung-hamburg`) — VERIFIED → STALE
+- Annuaire de l’accessibilité des cabinets médicaux et paramédicaux (`annuaire-de-laccessibilite-des-cabinets-medicaux-et-paramedicaux`) — STALE → VERIFIED
+- Annuaire et localisation des professionnels de santé en Île-de-France (`annuaire-et-localisation-des-professionnels-de-sante-en-ile-de-france`) — STALE → VERIFIED
+- API Parkings Rennes Métropole (`api-parkings-rennes-metropole`) — STALE → VERIFIED
+- [Archive] Population 2020 par CSP en Région Centre-Val de Loire (`archive-population-2020-par-csp-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive] Population active 2020 en Région Centre-Val de Loire (`archive-population-active-2020-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive] Population active de 15 ans ou plus ayant un emploi par sexe, lieu de travail et moyen de transport-2018 (`archive-population-active-de-15-ans-ou-plus-ayant-un-emploi-par-sexe-lieu-de-travail-et-moyen-de-transport-2018`) — STALE → VERIFIED
+- [Archive]Elus au Conseil Régional Centre-Val de Loire- mandat 2015-2021 (`archiveelus-au-conseil-regional-centre-val-de-loire-mandat-2015-2021`) — STALE → VERIFIED
+- [Archive]Emploi au lieu de travail 2016 selon l'activité en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2016-selon-lactivite-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Equipements sportifs en Région Centre-Val de Loire (`archiveequipements-sportifs-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Niveau de diplôme de la population en Région Centre-Val de Loire 2018 (`archiveniveau-de-diplome-de-la-population-en-region-centre-val-de-loire-2018`) — STALE → VERIFIED
+- [Archive]Niveau de diplôme de la population en Région Centre-Val de Loire 2021 (`archiveniveau-de-diplome-de-la-population-en-region-centre-val-de-loire-2021`) — STALE → VERIFIED
+- [Archive]Population 2016 par CSP en Région Centre-Val de Loire (`archivepopulation-2016-par-csp-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population active 2017 en Région Centre-Val de Loire (`archivepopulation-active-2017-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population active 2019 en Région Centre-Val de Loire (`archivepopulation-active-2019-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Population active de 15 ans ou plus ayant un emploi par sexe, lieu de travail et moyen de transport  - 2016 (`archivepopulation-active-de-15-ans-ou-plus-ayant-un-emploi-par-sexe-lieu-de-travail-et-moyen-de-transport-2016`) — STALE → VERIFIED
+- Arrondissements électoraux (`arrondissements-electoraux`) — STALE → VERIFIED
+- Associations du Poinçonnet et leur subvention en 2021 (`associations-du-poinconnet-et-leur-subvention-en-2021`) — STALE → VERIFIED
+- AU.Maritima enheter - nedladdningstjänst (`aumaritima-enheter-nedladdningstjanst`) — STALE → VERIFIED
+- AU.Maritima enheter - visningstjänst (`aumaritima-enheter-visningstjanst`) — STALE → VERIFIED
+- Ausgabestellen für Hundekot-Beutel im Stadtgebiet Wesel (`ausgabestellen-fur-hundekot-beutel-im-stadtgebiet-wesel`) — STALE → VERIFIED
+- Avis et conseils CADA-Conseil régional Centre-Val de Loire (`avis-et-conseils-cada-conseil-regional-centre-val-de-loire`) — STALE → VERIFIED
+- Axis cantonal roads (`axis-cantonal-roads`) — STALE → VERIFIED
+- …and 172 more
+
 ## 2026-12-22
 
 ### Removed (5)

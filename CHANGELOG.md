@@ -2,6 +2,68 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-24
+
+### Added (19)
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia`)
+- Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia-1`)
+- Entities of the public sector (`entities-of-the-public-sector`)
+- Entities of the public sector (`entities-of-the-public-sector-1`)
+- General subdirections of the institutional public sector (`general-subdirections-of-the-institutional-public-sector`)
+- General subdirections of the institutional public sector (`general-subdirections-of-the-institutional-public-sector-1`)
+- GLEIF LEI API (Global LEI Index) (`gleif-lei-api`)
+- Institutional public sector units assimilated to general management (`institutional-public-sector-units-assimilated-to-general-management`)
+- Institutional public sector units assimilated to general secretariat (`institutional-public-sector-units-assimilated-to-general-secretariat`)
+- Legal nature public sector entities (`legal-nature-public-sector-entities`)
+- National Statistics Postcode Lookup Camden (`national-statistics-postcode-lookup-camden`)
+- National Statistics Postcode Lookup Camden (`national-statistics-postcode-lookup-camden-1`)
+- National Statistics Postcode Lookup UK (`national-statistics-postcode-lookup-uk`)
+- National Statistics Postcode Lookup UK (`national-statistics-postcode-lookup-uk-1`)
+- Official Record of Sports Professionals in Catalonia (`official-record-of-sports-professionals-in-catalonia`)
+- Official register of suppliers of plant material (ROEPMV) (`official-register-of-suppliers-of-plant-material-roepmv`)
+- Official register of suppliers of plant material (ROEPMV) (`official-register-of-suppliers-of-plant-material-roepmv-1`)
+- Public sector registry of the Government of Catalonia. Generic data (`public-sector-registry-of-the-government-of-catalonia-generic-data`)
+- Public sector registry of the Government of Catalonia. Participants (`public-sector-registry-of-the-government-of-catalonia-participants`)
+
+### Removed (9)
+- Actions Numérique Responsable (`actions-numerique-responsable`)
+- Aire géographique à la commune des AOC/AOP viticoles (`aire-geographique-a-la-commune-des-aocaop-viticoles`)
+- Base Annuaire et localisation des professionnels de santé (`base-annuaire-et-localisation-des-professionnels-de-sante`)
+- Etablissements du domaine sanitaire et social (`etablissements-du-domaine-sanitaire-et-social`)
+- Liste des centres de vaccination Covid (`liste-des-centres-de-vaccination-covid`)
+- Masses d'eau – transition (`masses-deau-transition`)
+- Structure de la population active - par CSP et activité (`structure-de-la-population-active-par-csp-et-activite`)
+- Table des mâts éoliens (`table-des-mats-eoliens`)
+- Taille moyenne des ménages sur le territoire (`taille-moyenne-des-menages-sur-le-territoire`)
+
+### State changes (503)
+- Abfall und Recycling Hamburg (`abfall-und-recycling-hamburg`) — VERIFIED → STALE
+- Accidents corporels de la circulation de 2019 à 2024 (incluant les caractéristiques des lieux) (`accidents-corporels-de-la-circulation-de-2019-a-2024-incluant-les-caracteristiques-des-lieux`) — STALE → VERIFIED
+- Actions éducatives dans les lycées en 2012-2013 (`actions-educatives-dans-les-lycees-en-2012-2013`) — STALE → VERIFIED
+- Activités des îles de loisirs (`activites-des-iles-de-loisirs`) — STALE → VERIFIED
+- Agenda géolocalisé d'Issy-les-Moulineaux (`agenda-geolocalise-dissy-les-moulineaux`) — VERIFIED → STALE
+- Agglo - Station d'autopartage (`agglo-station-dautopartage`) — VERIFIED → STALE
+- Agriculture urbaine à Issy-les-Moulineaux (`agriculture-urbaine-a-issy-les-moulineaux`) — STALE → VERIFIED
+- Aide à l'équipement des formations post-bac 2012-2013 (`aide-a-lequipement-des-formations-post-bac-2012-2013`) — STALE → VERIFIED
+- Aides et appels à projets de la Région (`aides-et-appels-a-projets-de-la-region`) — STALE → VERIFIED
+- Alimentation et produits locaux GPS - 2024 (`alimentation-et-produits-locaux-gps-2024`) — STALE → VERIFIED
+- ALKIS - ausgewählte Daten Hamburg (`alkis-ausgewahlte-daten-hamburg`) — VERIFIED → STALE
+- Analyses d'eau - 2022 - Production (`analyses-deau-2022-production`) — STALE → VERIFIED
+- Angebote und Nutzung der Jugendmusikschulen Hamburg (`angebote-und-nutzung-der-jugendmusikschulen-hamburg`) — VERIFIED → STALE
+- Aquifères (`aquiferes`) — VERIFIED → STALE
+- [Archive] Emploi au lieu de travail 2022 selon l'activité en Région Centre-Val de Loire (`archive-emploi-au-lieu-de-travail-2022-selon-lactivite-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- [Archive]Activité partielle - Heures indemnisées en région Centre-Val de Loire par secteur d'activité-trimestriel (`archiveactivite-partielle-heures-indemnisees-en-region-centre-val-de-loire-par-secteur-dactivite-trimestriel`) — STALE → VERIFIED
+- Arrêts et lignes associées (`arrets-et-lignes-associees`) — STALE → VERIFIED
+- Arrondissements postaux (`arrondissements-postaux`) — VERIFIED → STALE
+- Base comparateur de territoires (`base-comparateur-de-territoires`) — STALE → VERIFIED
+- Base Mérimée (`base-merimee`) — STALE → VERIFIED
+- Base officielle des codes postaux en Centre-Val de Loire (`base-officielle-des-codes-postaux-en-centre-val-de-loire`) — STALE → VERIFIED
+- Base permanente des équipements 2016 (`base-permanente-des-equipements-2016`) — STALE → VERIFIED
+- Bassins versants (`bassins-versants`) — VERIFIED → STALE
+- Bâtiments et objets classés (`batiments-et-objets-classes`) — STALE → VERIFIED
+- Behindertenstellplätze Hamburg (`behindertenstellplatze-hamburg`) — VERIFIED → STALE
+- …and 478 more
+
 ## 2026-12-23
 
 ### Removed (25)

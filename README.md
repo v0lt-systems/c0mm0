@@ -15,7 +15,7 @@ catalog.
 | Entries | 13789 |
 | API | 10254 |
 | DATASET | 3535 |
-| Verified | 12737 |
+| Verified | 12685 |
 | Countries | 34 |
 <!-- stats:end -->
 

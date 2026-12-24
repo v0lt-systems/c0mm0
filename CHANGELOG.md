@@ -4,6 +4,36 @@ Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/r
 
 ## 2026-12-24
 
+### State changes (60)
+- Αριθμός ημερών ανά έτος με ΤΧ > 35 °C - πολύ θερμές ημέρες (`35-c-3`) — VERIFIED → STALE
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Ρεθύμνου (πολυγωνικό) (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-rethymnoy-polygoniko-2`) — VERIFIED → STALE
+- Αρχαιολογία / Τοπίο (`archaiologia-topio`) — VERIFIED → STALE
+- Ceny ofertowe mieszkań dewelopera WIEL-BUD Krzysztof Adam Wielgosz (`ceny-ofertowe-mieszkan-dewelopera-wiel-bud-krzysztof-adam-wielgosz`) — VERIFIED → FAILING
+- Χάρτης Πλημμύρας 13-11-2020 - Αδελιανός Κάμπος Ρεθύμνου - Ίχνη Διαγραμμάτων (`chartis-plimmyras-13-11-2020-adelianos-kampos-rethymnoy-ichni-diagrammaton`) — VERIFIED → STALE
+- Διάγραμμα 1089/Δ/1993 (`diagramma-1089d1993`) — VERIFIED → STALE
+- Διάγραμμα 130/Δ/1974 (`diagramma-130d1974`) — VERIFIED → STALE
+- Διάγραμμα 182/Δ/1968 (`diagramma-182d1968`) — VERIFIED → STALE
+- Διάγραμμα 19/Α/1953 (`diagramma-19a1953-2`) — VERIFIED → STALE
+- Διάγραμμα 202/Δ/1985 (`diagramma-202d1985`) — VERIFIED → STALE
+- Διάγραμμα 357/Δ/1995 (`diagramma-357d1995`) — VERIFIED → STALE
+- Διάγραμμα 386/Δ/1988 (`diagramma-386d1988-4`) — VERIFIED → STALE
+- Διάγραμμα 693/Δ/1987 (`diagramma-693d1987`) — VERIFIED → STALE
+- Διάγραμμα Πράξης Εφαρμογής - Συντ/νες Πολυγωνομετρικών- Πινακίδα 1 (`diagramma-praxis-efarmogis-syntnes-polygonometrikon-pinakida-1`) — VERIFIED → STALE
+- Dialogforum Schiene Hamburg-Altona (`dialogforum-schiene-hamburg-altona`) — VERIFIED → STALE
+- European Central Bank — PCN dataflow (`ecb-dataflow-pcn`) — VERIFIED → STALE
+- Geodaten zu Wahlen von Schleswig-Holstein (Bundestags- und Landtagswahl) (`geodaten-zu-wahlen-von-schleswig-holstein-bundestags-und-landtagswahl`) — VERIFIED → STALE
+- Gesundheitliche Beratungs- und Präventionsangebote Hamburg (`gesundheitliche-beratungs-und-praventionsangebote-hamburg`) — VERIFIED → STALE
+- HVD - Annex 2 Earth Observation and Environment - Air - Air Quality - Information on primary validated assessment data - measurements (2023) (`hvd-annex-2-earth-observation-and-environment-air-air-quality-information-on-primary-validated-assessment-data-measurements-2023`) — VERIFIED → STALE
+- HVD - Annex 2 Earth Observation and Environment - Air - Air Quality - Information on primary validated assessment data - measurements (2023) (`hvd-annex-2-earth-observation-and-environment-air-air-quality-information-on-primary-validated-assessment-data-measurements-2023-1`) — VERIFIED → STALE
+- Installations de combustion moyennes (`installations-de-combustion-moyennes`) — VERIFIED → STALE
+- Καμένη έκταση στις Μέλαμπες Ρεθύμνου - Ταξινόμηση Δασικού Χάρτη (`kameni-ektasi-stis-melampes-rethymnoy-taxinomisi-dasikoy-charti`) — VERIFIED → STALE
+- Límites PORN de los Parques Naturales de la Comunitat Valenciana (`limites-porn-de-los-parques-naturales-de-la-comunitat-valenciana`) — VERIFIED → UNVERIFIED
+- Mautstraßen Hamburg (`mautstraen-hamburg`) — VERIFIED → STALE
+- Μουσεία Π.Ε. Χανίων (`moyseia-pe-chanion-1`) — VERIFIED → STALE
+- …and 35 more
+
+## 2026-12-24
+
 ### Added (19)
 - Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia`)
 - Degrees / certificates that give access to registration in the Official Register of Sports Professionals in Catalonia (`degrees-certificates-that-give-access-to-registration-in-the-official-register-of-sports-professionals-in-catalonia-1`)

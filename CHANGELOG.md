@@ -2,6 +2,57 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-25
+
+### Removed (19)
+- Aire géographique à la commune des AOC/AOP non viticoles (`aire-geographique-a-la-commune-des-aocaop-non-viticoles`)
+- [Archive] Fiches Communales et indicateurs Insee millésime 2021 (édition 2024) (`archive-fiches-communales-et-indicateurs-insee-millesime-2021-edition-2024`)
+- [ARCHIVES] Données hospitalières relatives à l'épidémie de COVID-19 en France (`archives-donnees-hospitalieres-relatives-a-lepidemie-de-covid-19-en-france`)
+- [ARCHIVES] Données urgences hospitalières - SOS Médécins relatives à l'épidémie de COVID-19 en France (`archives-donnees-urgences-hospitalieres-sos-medecins-relatives-a-lepidemie-de-covid-19-en-france`)
+- Caractéristiques de l'emploi en 2018 (`caracteristiques-de-lemploi-en-2018`)
+- Communes rurales (`communes-rurales`)
+- Demandes de valeurs foncières géolocalisées (DVF) (`demandes-de-valeurs-foncieres-geolocalisees-dvf`)
+- Données carroyées à 1km -  Population et logement (`donnees-carroyees-a-1km-population-et-logement`)
+- Données carroyées à 200m - Population et logement (`donnees-carroyees-a-200m-population-et-logement`)
+- Données éCO2mix en PACA consolidées et définitives (janvier 2013 à janvier 2020) (`donnees-eco2mix-en-paca-consolidees-et-definitives-janvier-2013-a-janvier-2020`)
+- Effectifs d'élèves des établissements du second degré (`effectifs-deleves-des-etablissements-du-second-degre`)
+- Fréquentation en gares métropole d'Aix-Marseille-Provence (`frequentation-en-gares-metropole-daix-marseille-provence`)
+- Implantations des établissements d'enseignement supérieur publics (`implantations-des-etablissements-denseignement-superieur-publics`)
+- Masses d'eau – souterraine (`masses-deau-souterraine`)
+- nombre total points de charge (`nombre-total-points-de-charge`)
+- Postes électriques de distribution publique (postes HTA/BT) (`postes-electriques-de-distribution-publique-postes-htabt`)
+- Puissances Électriques au pas 15 minutes (`puissances-electriques-au-pas-15-minutes`)
+- Recensement de la population 2016 - Base infracommunale (IRIS) (`recensement-de-la-population-2016-base-infracommunale-iris`)
+- Sentiers balisés sur le Parc national des Calanques (`sentiers-balises-sur-le-parc-national-des-calanques`)
+
+### State changes (692)
+- 008018FS000424-1976E (`008018fs000424-1976e`) — VERIFIED → STALE
+- Αριθμός ημερών ανά έτος με ΤΧ > 30 °C - θερμές ημέρες (`30-c-2`) — VERIFIED → STALE
+- Αριθμός ημερών ανά έτος με ΤΧ > 30 °C - θερμές ημέρες (`30-c-3`) — VERIFIED → STALE
+- Αριθμός ημερών ανά έτος με ΤΧ > 35 °C - πολύ θερμές ημέρες (`35-c-2`) — VERIFIED → STALE
+- a_008018FS000424-1976E (`a008018fs000424-1976e`) — VERIFIED → STALE
+- Abstellflächen und Parkverbotszonen E-Scooter Hamburg (`abstellflachen-und-parkverbotszonen-e-scooter-hamburg`) — VERIFIED → STALE
+- Αεροδρόμια - Ελικοδρόμια - Χώροι προσγείωσης ελικοπτέρων Π.Ε. Λασιθίου (`aerodromia-elikodromia-choroi-prosgeiosis-elikopteron-pe-lasithioy`) — VERIFIED → STALE
+- Agglo - Corridors écologiques (`agglo-corridors-ecologiques`) — VERIFIED → STALE
+- Agglo - Sites et objets inscrits (lignes) (`agglo-sites-et-objets-inscrits-lignes`) — VERIFIED → STALE
+- Aires de camping-car en Région Centre-Val de Loire (`aires-de-camping-car-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Aktuelle Verkehrsinformationen Polizei Hamburg (`aktuelle-verkehrsinformationen-polizei-hamburg`) — VERIFIED → STALE
+- Allgemeiner Sozialer Dienst (ASD) Hamburg (`allgemeiner-sozialer-dienst-asd-hamburg`) — VERIFIED → STALE
+- anad_ras_19_geo_monolofos_1998_sym_dia_syn_1_1 (`anadras19geomonolofos1998symdiasyn11`) — VERIFIED → STALE
+- anad_ras_19_geo_oraiokastro_1966_sym_dia_1_1 (`anadras19geooraiokastro1966symdia11`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 1981-2010 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-1981-2010`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 2020-2049 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-2020-2049`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 200m, 2020-2049 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-200m-2020-2049`) — VERIFIED → STALE
+- Angebote des freiwilligen Engagements Hamburg (`angebote-des-freiwilligen-engagements-hamburg`) — VERIFIED → STALE
+- Angebote und Nutzung der Jugendsozialarbeit Hamburg (`angebote-und-nutzung-der-jugendsozialarbeit-hamburg`) — VERIFIED → STALE
+- Anteile Kinder mit nicht-deutscher Familiensprache in Kitas Hamburg (`anteile-kinder-mit-nicht-deutscher-familiensprache-in-kitas-hamburg`) — VERIFIED → STALE
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Χανίων (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-chanion`) — VERIFIED → STALE
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Ρεθύμνου (πολυγωνικό) (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-rethymnoy-polygoniko`) — VERIFIED → STALE
+- Απαλλοτριώσεις Επαρχιακού Οδικού Δικτύου Π.Ε. Χανίων (`apallotrioseis-eparchiakoy-odikoy-diktyoy-pe-chanion-1`) — VERIFIED → STALE
+- Αρχαιολογικοί Χώροι (`archaiologikoi-choroi`) — VERIFIED → STALE
+- Αρχαιολογικοί χώροι Π.Ε. Ηρακλείου (`archaiologikoi-choroi-pe-irakleioy`) — VERIFIED → STALE
+- …and 667 more
+
 ## 2026-12-24
 
 ### State changes (60)

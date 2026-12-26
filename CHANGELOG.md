@@ -2,6 +2,54 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-26
+
+### Removed (16)
+- Aire géographique à la commune des IGP (`aire-geographique-a-la-commune-des-igp`)
+- Base permanente des équipements 2018 (`base-permanente-des-equipements-2018`)
+- Demande de valeurs foncières agrégée à la mutation (DVF+) (`demande-de-valeurs-foncieres-agregee-a-la-mutation-dvf-1`)
+- Emploi - population active en 2020 (`emploi-population-active-en-2020`)
+- Historique de la qualité des eaux de baignades dans les bouches du Rhône (`historique-de-la-qualite-des-eaux-de-baignades-dans-les-bouches-du-rhone`)
+- Masses d'eau – riviere (`masses-deau-riviere`)
+- Modes de déplacement domicile-travail en 2018 (`modes-de-deplacement-domicile-travail-en-2018`)
+- Mon réseau mobile, cartes de couverture 4G des opérateurs mobiles (`mon-reseau-mobile-cartes-de-couverture-4g-des-operateurs-mobiles`)
+- Naissances par commune, département et région de 2009 à 2018 (`naissances-par-commune-departement-et-region-de-2009-a-2018`)
+- Ports certifiés "ports propres" (`ports-certifies-ports-propres`)
+- Registre français des émissions polluantes - Production déchets (`registre-francais-des-emissions-polluantes-production-dechets`)
+- Revenus déclarés, pauvreté et niveau de vie en 2014 (IRIS) (`revenus-declares-pauvrete-et-niveau-de-vie-en-2014-iris`)
+- Sites de prélèvements grand public, pour les tests COVID (`sites-de-prelevements-grand-public-pour-les-tests-covid`)
+- Sites et paysages classés (`sites-et-paysages-classes`)
+- Sites Industriels Classés SEVESO (`sites-industriels-classes-seveso`)
+- Trafic annuel entrant par station du réseau ferré 2013 (`trafic-annuel-entrant-par-station-du-reseau-ferre-2013`)
+
+### State changes (370)
+- 23102025_Dane zgodne z ustawa deweloperską _Projekt Pawia _Kielce (`23102025dane-zgodne-z-ustawa-deweloperska-projekt-pawia-kielce`) — VERIFIED → STALE
+- 3ewijzigingomgevingsplan 20251128 (`3ewijzigingomgevingsplan-20251128`) — VERIFIED → FAILING
+- Abhängig Beschäftigte der Niederlassungen (B-N, P-S) nachausgewählten Wirtschaftsabschnitten (WZ 2008) - Jahr -regionale Tiefe: Kreise und krfr. Städte (`abhangig-beschaftigte-der-niederlassungen-b-n-p-s-nachausgewahlten-wirtschaftsabschnitten-wz-2008-jahr-regionale-tiefe-kreise-und-krfr-stadte`) — VERIFIED → STALE
+- Adressen Stadt Aachen (`adressen-stadt-aachen`) — VERIFIED → STALE
+- Agglo - Bâtiments et objets protégés - Ponctuels (`agglo-batiments-et-objets-proteges-ponctuels`) — VERIFIED → STALE
+- Agglo - Communes et territoires voisins (`agglo-communes-et-territoires-voisins`) — VERIFIED → STALE
+- Agglo - Mesures mobilité (linéaires) (`agglo-mesures-mobilite-lineaires`) — VERIFIED → STALE
+- Agglo - Opérations d'aménagement (`agglo-operations-damenagement`) — VERIFIED → STALE
+- Aires de covoiturage en France (`aires-de-covoiturage-en-france-1`) — VERIFIED → STALE
+- AM.Naturvårdsavtal upprättade av Skogsstyrelsen.WMS (`amnaturvardsavtal-upprattade-av-skogsstyrelsenwms`) — VERIFIED → STALE
+- anad_ras_19_geo_kamara_1962_sym_dia_saak_drymou_ 1_1 (`anadras19geokamara1962symdiasaakdrymou-11`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 2045-2074 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-2045-2074`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 2070-2099 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-2070-2099`) — VERIFIED → STALE
+- API 3 derniers bilans annuels - Banque de France | Bouquet API Entreprise (`api-3-derniers-bilans-annuels-banque-de-france-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API actes et bilans - Inpi | Bouquet API Entreprise (`api-actes-et-bilans-inpi-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Certification RGE - Ademe | Bouquet API Entreprise (`api-certification-rge-ademe-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Données associations - DJEPVA | Bouquet API Entreprise (`api-donnees-associations-djepva-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Extrait RCS - Infogreffe | Bouquet API Entreprise (`api-extrait-rcs-infogreffe-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Géorisques (`api-georisques`) — VERIFIED → UNVERIFIED
+- API Liasses fiscales - DGFIP | Bouquet API Entreprise (`api-liasses-fiscales-dgfip-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Maladies Rares (ORPHAcode) (`api-maladies-rares-orphacode`) — UNVERIFIED → VERIFIED
+- API Professionnels RGE (`api-professionnels-rge`) — STALE → VERIFIED
+- API Subventions des associations - Data.Subvention | Bouquet API Entreprise (`api-subventions-des-associations-datasubvention-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- Aquathermie (`aquathermie`) — VERIFIED → FAILING
+- Axis cantonal roads (`axis-cantonal-roads`) — VERIFIED → STALE
+- …and 345 more
+
 ## 2026-12-25
 
 ### Removed (19)

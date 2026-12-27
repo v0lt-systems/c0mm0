@@ -2,6 +2,46 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-27
+
+### Removed (8)
+- Adresse et géolocalisation des établissements d'enseignement du premier et second degrés (`adresse-et-geolocalisation-des-etablissements-denseignement-du-premier-et-second-degres`)
+- Emploi - population active en 2017 (`emploi-population-active-en-2017`)
+- Indicateurs de suivi de l’épidémie de COVID-19 en France (`indicateurs-de-suivi-de-lepidemie-de-covid-19-en-france`)
+- Liste des objets protégés au titre des Monuments historiques (`liste-des-objets-proteges-au-titre-des-monuments-historiques`)
+- Masses d'eau – profondeur 1 et 2 (`masses-deau-profondeur-1-et-2`)
+- Points d'accueil numériques (`points-daccueil-numeriques`)
+- Sécurité routière, les radars et leur géolocalisation (`securite-routiere-les-radars-et-leur-geolocalisation`)
+- Trafic annuel entrant par station du réseau ferré 2016 (`trafic-annuel-entrant-par-station-du-reseau-ferre-2016`)
+
+### State changes (199)
+- Agenda géolocalisé d'Issy-les-Moulineaux (`agenda-geolocalise-dissy-les-moulineaux`) — STALE → VERIFIED
+- AGGLO - Divisions administratives au milieu du XVIIIè siècle (`agglo-divisions-administratives-au-milieu-du-xviiie-siecle`) — VERIFIED → STALE
+- Agglo - Historical Atlas - Departments of Ain and Mont Blanc in 1793 (`agglo-historical-atlas-departments-of-ain-and-mont-blanc-in-1793`) — VERIFIED → STALE
+- Agglo - Station d'autopartage (`agglo-station-dautopartage`) — STALE → VERIFIED
+- Amtlicher Stadtplan Stadt Aachen (`amtlicher-stadtplan-stadt-aachen`) — VERIFIED → STALE
+- API Attestation de vigilance - Urssaf | Bouquet API Entreprise (`api-attestation-de-vigilance-urssaf-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Attestation fiscale - DGFIP | Bouquet API Entreprise (`api-attestation-fiscale-dgfip-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Certificat cotisations congés pays et chômage intempéries - CIBTP | Bouquet API Entreprise (`api-certificat-cotisations-conges-pays-et-chomage-intemperies-cibtp-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Complémentaire santé solidaire | Bouquet API Particulier (`api-complementaire-sante-solidaire-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Conformité cotisations de sécurité sociale agricole - MSA | Bouquet API Entreprise (`api-conformite-cotisations-de-securite-sociale-agricole-msa-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Conformité cotisations retraite complémentaire - ProBTP | Bouquet API Entreprise (`api-conformite-cotisations-retraite-complementaire-probtp-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API contrôle CVEC (contribution de vie étudiante) (`api-controle-cvec-contribution-de-vie-etudiante`) — UNVERIFIED → FAILING
+- API ECLAIRE (`api-eclaire`) — UNVERIFIED → VERIFIED
+- API Effectifs annuels d'une unité légale - GIP MDS | Bouquet API Entreprise (`api-effectifs-annuels-dune-unite-legale-gip-mds-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Effectifs mensuels d'un établissement - GIP MDS | Bouquet API Entreprise (`api-effectifs-mensuels-dun-etablissement-gip-mds-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Export des Données de theses.fr (`api-export-des-donnees-de-thesesfr`) — UNVERIFIED → VERIFIED
+- API Immatriculation EORI - Douanes | Bouquet API Entreprise (`api-immatriculation-eori-douanes-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API IMOPE — Observatoire National des Bâtiments (`api-imope-observatoire-national-des-batiments`) — UNVERIFIED → VERIFIED
+- API Mandataires sociaux - Infogreffe | Bouquet API Entreprise (`api-mandataires-sociaux-infogreffe-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API publique CIVIX (`api-publique-civix`) — UNVERIFIED → VERIFIED
+- API Service national - DSNJ | Bouquet API Particulier (`api-service-national-dsnj-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut étudiant boursier | Bouquet API Particulier (`api-statut-etudiant-boursier-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut sportif de haut niveau et sur liste ministérielle - Sport Data Hub | Bouquet API Particulier (`api-statut-sportif-de-haut-niveau-et-sur-liste-ministerielle-sport-data-hub-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Tierce Déclaration Cesu (`api-tierce-declaration-cesu`) — VERIFIED → STALE
+- Arch Archeologische Waardenkaart (`arch-archeologische-waardenkaart`) — VERIFIED → FAILING
+- …and 174 more
+
 ## 2026-12-26
 
 ### Removed (16)

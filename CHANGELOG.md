@@ -2,6 +2,47 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-28
+
+### Removed (9)
+- Aires et produits AOC/AOP et IGP (`aires-et-produits-aocaop-et-igp`)
+- Base Hydrographie : Points d'eau (`base-hydrographie-points-deau`)
+- Demande de valeurs foncières agrégée à la mutation (DVF+) (`demande-de-valeurs-foncieres-agregee-a-la-mutation-dvf`)
+- Etablissements EHPAD, ESLD (établissement de soin longue durée) et RA (résidence autonomie) (`etablissements-ehpad-esld-etablissement-de-soin-longue-duree-et-ra-residence-autonomie`)
+- Mesures mensuelles des polluants principaux (`mesures-mensuelles-des-polluants-principaux`)
+- Partenaire de la carte jeune (`partenaire-de-la-carte-jeune`)
+- Recensement de la population 2017 - Base infracommunale (IRIS) (`recensement-de-la-population-2017-base-infracommunale-iris`)
+- Structure de la population active - par sexe et activité (`structure-de-la-population-active-par-sexe-et-activite`)
+- Taux de motorisation des ménages en 2018 (`taux-de-motorisation-des-menages-en-2018`)
+
+### State changes (292)
+- Αεροδρόμια - Ελικοδρόμια - Χώροι προσγείωσης ελικοπτέρων Π.Ε. Λασιθίου (`aerodromia-elikodromia-choroi-prosgeiosis-elikopteron-pe-lasithioy`) — STALE → VERIFIED
+- Agglo - Couverture du sol périmètre par analysis spectrale (basse) (`agglo-couverture-du-sol-perimetre-par-analysis-spectrale-basse`) — VERIFIED → STALE
+- Agglo - Interfaces multimodales - Stratégie du Projet d'agglomération (`agglo-interfaces-multimodales-strategie-du-projet-dagglomeration`) — VERIFIED → STALE
+- Agglo - Sites et objets inscrits (lignes) (`agglo-sites-et-objets-inscrits-lignes`) — STALE → VERIFIED
+- AGGLO - Situation au début de l'Empire romain (`agglo-situation-au-debut-de-lempire-romain`) — VERIFIED → STALE
+- AM.Naturvårdsavtal upprättade av Skogsstyrelsen.WMS (`amnaturvardsavtal-upprattade-av-skogsstyrelsenwms`) — STALE → VERIFIED
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Χανίων (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-chanion`) — STALE → VERIFIED
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Ρεθύμνου (πολυγωνικό) (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-rethymnoy-polygoniko-2`) — STALE → VERIFIED
+- Απαλλοτριώσεις Επαρχιακού Οδικού Δικτύου Π.Ε. Χανίων (`apallotrioseis-eparchiakoy-odikoy-diktyoy-pe-chanion-1`) — STALE → VERIFIED
+- API Impôt particulier (`api-impot-particulier`) — VERIFIED → STALE
+- API Liens de succession - Insee | Bouquet API Entreprise (`api-liens-de-succession-insee-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Médicaments FR (`api-medicaments-fr`) — UNVERIFIED → VERIFIED
+- API Quotient familial MSA & CAF | Bouquet API Particulier (`api-quotient-familial-msa-caf-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut allocation de soutien familial (ASF) | Bouquet API Particulier (`api-statut-allocation-de-soutien-familial-asf-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut prime d'activité | Bouquet API Particulier (`api-statut-prime-dactivite-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- Αρχαιολογία / Τοπίο (`archaiologia-topio`) — STALE → VERIFIED
+- Αρχαιολογικοί Χώροι (`archaiologikoi-choroi`) — STALE → VERIFIED
+- Archivale des Monats Stadt Aachen (`archivale-des-monats-stadt-aachen`) — VERIFIED → STALE
+- Archives entrées aux Archives régionales Occitanie entre 2016 et 2025 (`archives-entrees-aux-archives-regionales-occitanie-entre-2016-et-2025`) — STALE → VERIFIED
+- Area stradale (`area-stradale-28`) — VERIFIED → STALE
+- Arrondissements électoraux (`arrondissements-electoraux`) — VERIFIED → STALE
+- Bak (`bak`) — VERIFIED → FAILING
+- Base de datos EIDOS (`base-de-datos-eidos`) — VERIFIED → FAILING
+- Bassins versants des stations hydrométriques (`bassins-versants-des-stations-hydrometriques`) — VERIFIED → STALE
+- Bâtiments hors-sol (`batiments-hors-sol`) — VERIFIED → STALE
+- …and 267 more
+
 ## 2026-12-27
 
 ### Removed (8)

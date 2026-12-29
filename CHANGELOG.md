@@ -2,6 +2,43 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-29
+
+### Removed (5)
+- Commerces Engagés dans des pratiques responsables (`commerces-engages-dans-des-pratiques-responsables`)
+- Fréquentation du Pôle de La Défense (expérimentation de lissage des heures de pointe) (`frequentation-du-pole-de-la-defense-experimentation-de-lissage-des-heures-de-pointe`)
+- Prénoms donnés par département - Millésimé - PACA (`prenoms-donnes-par-departement-millesime-paca`)
+- Trafic annuel entrant par station du réseau ferré 2014 (`trafic-annuel-entrant-par-station-du-reseau-ferre-2014`)
+- Trafic annuel entrant par station du réseau ferré 2017 (`trafic-annuel-entrant-par-station-du-reseau-ferre-2017`)
+
+### State changes (311)
+- 23102025_Dane zgodne z ustawa deweloperską _Projekt Pawia _Kielce (`23102025dane-zgodne-z-ustawa-deweloperska-projekt-pawia-kielce`) — STALE → VERIFIED
+- Αριθμός ημερών ανά έτος με ΤΧ > 30 °C - θερμές ημέρες (`30-c-3`) — STALE → VERIFIED
+- Agglo - Bâtiments et objets protégés - Ponctuels (`agglo-batiments-et-objets-proteges-ponctuels`) — STALE → VERIFIED
+- Agglo - Communes et territoires voisins (`agglo-communes-et-territoires-voisins`) — STALE → VERIFIED
+- Agglo - Mesures mobilité (linéaires) (`agglo-mesures-mobilite-lineaires`) — STALE → VERIFIED
+- Agglo - Opérations d'aménagement (`agglo-operations-damenagement`) — STALE → VERIFIED
+- Agglo - Sites et objets inscrits (surfaces) (`agglo-sites-et-objets-inscrits-surfaces`) — VERIFIED → STALE
+- Aires de covoiturage en France (`aires-de-covoiturage-en-france-1`) — STALE → VERIFIED
+- AM.Naturvårdsavtal upprättade av Skogsstyrelsen.ATOM (`amnaturvardsavtal-upprattade-av-skogsstyrelsenatom`) — VERIFIED → STALE
+- anad_ras_19_geo_kamara_1962_sym_dia_saak_drymou_ 1_1 (`anadras19geokamara1962symdiasaakdrymou-11`) — STALE → VERIFIED
+- anad_ras_19_geo_monolofos_1998_sym_dia_syn_1_1 (`anadras19geomonolofos1998symdiasyn11`) — STALE → VERIFIED
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 1981-2010 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-1981-2010`) — STALE → VERIFIED
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 2020-2049 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-2020-2049`) — STALE → VERIFIED
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 2045-2074 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-2045-2074`) — STALE → VERIFIED
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 10m, 2070-2099 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-10m-2070-2099`) — STALE → VERIFIED
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 200m, 1981-2010 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-200m-1981-2010`) — VERIFIED → STALE
+- Απαγόρευση κυκλοφορίας σε δείκτη κινδύνου πυρκαγιάς 4 & 5 Π.Ε. Ρεθύμνου (πολυγωνικό) (`apagoreysi-kykloforias-se-deikti-kindynoy-pyrkagias-4-5-pe-rethymnoy-polygoniko`) — STALE → VERIFIED
+- API Bénéficiaires effectifs - Inpi | Bouquet API Entreprise (`api-beneficiaires-effectifs-inpi-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Chiffre d'affaires - DGFIP | Bouquet API Entreprise (`api-chiffre-daffaires-dgfip-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Données du répertoire Sirene - Insee | Bouquet API Entreprise (`api-donnees-du-repertoire-sirene-insee-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API N°TVA intracommunautaire français - Commission européenne | Bouquet API Entreprise (`api-ntva-intracommunautaire-francais-commission-europeenne-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Participation familiale EAJE | Bouquet API Particulier (`api-participation-familiale-eaje-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut allocation adulte handicapé (AAH) | Bouquet API Particulier (`api-statut-allocation-adulte-handicape-aah-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut élève scolarisé et boursier | Bouquet API Particulier (`api-statut-eleve-scolarise-et-boursier-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Statut revenu de solidarité active (RSA) | Bouquet API Particulier (`api-statut-revenu-de-solidarite-active-rsa-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- …and 286 more
+
 ## 2026-12-28
 
 ### Removed (9)

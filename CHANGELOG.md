@@ -2,6 +2,40 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-30
+
+### Removed (2)
+- Prévisions Météo France pour Toulouse Métropole (`previsions-meteo-france-pour-toulouse-metropole`)
+- Vigicrues - Hauteurs et débits des cours d’eau (`vigicrues-hauteurs-et-debits-des-cours-deau`)
+
+### State changes (255)
+- Αριθμός ημερών ανά έτος με ΤΧ > 35 °C - πολύ θερμές ημέρες (`35-c-3`) — STALE → VERIFIED
+- Adresses géoréférencées à l'entrée du bâtiment (`adresses-georeferencees-a-lentree-du-batiment`) — VERIFIED → STALE
+- Agglo - addresses (`agglo-addresses`) — VERIFIED → STALE
+- Agglo - Mesures environnement et paysage (`agglo-mesures-environnement-et-paysage`) — VERIFIED → STALE
+- anad_ras_19_geo_oraiokastro_1966_sym_dia_1_1 (`anadras19geooraiokastro1966symdia11`) — STALE → VERIFIED
+- API Carte professionnelle travaux publics - Fntp | Bouquet API Entreprise (`api-carte-professionnelle-travaux-publics-fntp-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Certificat cotisations congés pays et chômage intempéries - CNETP | Bouquet API Entreprise (`api-certificat-cotisations-conges-pays-et-chomage-intemperies-cnetp-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Certification d'ingénierie - OPQIBI | Bouquet API Entreprise (`api-certification-dingenierie-opqibi-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Certification Qualibat | Bouquet API Entreprise (`api-certification-qualibat-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Certification Qualifelec | Bouquet API Entreprise (`api-certification-qualifelec-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Diffusion des Fichiers de Theses sur theses.fr (`api-diffusion-des-fichiers-de-theses-sur-thesesfr`) — UNVERIFIED → VERIFIED
+- API Diffusion des Fichiers de Thèses sur theses.fr (`api-diffusion-des-fichiers-de-theses-sur-thesesfr-2`) — UNVERIFIED → VERIFIED
+- API Interroger les Données de theses.fr (`api-interroger-les-donnees-de-thesesfr`) — UNVERIFIED → VERIFIED
+- API liens capitalistiques - DGFIP | Bouquet API Entreprise (`api-liens-capitalistiques-dgfip-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Paiements versés par FranceTravail | Bouquet API Particulier (`api-paiements-verses-par-francetravail-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- API Particulier (`api-particulier`) — UNVERIFIED → VERIFIED
+- API Qualiopi & habilitations France compétences - Carif-Oref | Bouquet API Entreprise (`api-qualiopi-habilitations-france-competences-carif-oref-bouquet-api-entreprise`) — UNVERIFIED → VERIFIED
+- API Statut demandeur d'emploi | Bouquet API Particulier (`api-statut-demandeur-demploi-bouquet-api-particulier`) — UNVERIFIED → VERIFIED
+- [Archive]Niveau de diplôme de la population en Région Centre-Val de Loire 2017 (`archiveniveau-de-diplome-de-la-population-en-region-centre-val-de-loire-2017`) — STALE → VERIFIED
+- Autorisation de construire - Dossier (`autorisation-de-construire-dossier`) — VERIFIED → STALE
+- Autorisation de construire - Objet (`autorisation-de-construire-objet`) — STALE → VERIFIED
+- Base Nationale des Bâtiments - GPS (`base-nationale-des-batiments-gps`) — VERIFIED → STALE
+- Basement Technical Cadastre (CTSS) - Geotechnical Point (`basement-technical-cadastre-ctss-geotechnical-point`) — VERIFIED → STALE
+- Basement Technical Cadastre (CTSS) - Various points (`basement-technical-cadastre-ctss-various-points`) — VERIFIED → STALE
+- Bâtiments 3D projets (`batiments-3d-projets`) — VERIFIED → STALE
+- …and 230 more
+
 ## 2026-12-29
 
 ### Removed (5)

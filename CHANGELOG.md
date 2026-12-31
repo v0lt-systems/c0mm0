@@ -2,6 +2,92 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2026-12-31
+
+### Added (59)
+- Base Map Winter (Vector Tile Style) (`base-map-winter-vector-tile-style-1`)
+- Basis-DLM (BLDM) (`basis-dlm-bldm`)
+- Bathing water (`bathing-water`)
+- Centralna Ewidencja i Informacja o Działalności Gospodarczej (`centralna-ewidencja-i-informacja-o-dziaalnosci-gospodarczej`)
+- Clearance of accounts Bizau 2020 (Statistik Austria) (`clearance-of-accounts-bizau-2020-statistik-austria`)
+- Clearance of accounts Helfenberg 2021 (Statistik Austria) (`clearance-of-accounts-helfenberg-2021-statistik-austria`)
+- Clearance of accounts Kaumberg 2020 (Statistik Austria) (`clearance-of-accounts-kaumberg-2020-statistik-austria`)
+- Clearance of accounts Kaumberg 2021 (Statistik Austria) (`clearance-of-accounts-kaumberg-2021-statistik-austria`)
+- Clearance of accounts Kemeten 2020 (Statistik Austria) (`clearance-of-accounts-kemeten-2020-statistik-austria`)
+- Clearance of accounts Kemeten 2022 (Statistik Austria) (`clearance-of-accounts-kemeten-2022-statistik-austria`)
+- Clearance of accounts Kukmirn 2020 (Statistics Austria) (`clearance-of-accounts-kukmirn-2020-statistics-austria`)
+- Clearance of accounts Mötz 2021 (Statistik Austria) (`clearance-of-accounts-motz-2021-statistik-austria`)
+- Clearance of accounts Pama 2020 (Statistics Austria) (`clearance-of-accounts-pama-2020-statistics-austria`)
+- Consumption Coverage, Hourly National Statistics (`consumption-coverage-hourly-national-statistics`)
+- Consumption Coverage, Hourly National Statistics (`consumption-coverage-hourly-national-statistics-1`)
+- Countries, 2016 - Administrative Units - Dataset (`countries-2016-administrative-units-dataset`)
+- Datos de Open Social Data (`datos-de-open-social-data-1`)
+- DBSM R2025: EU Digital Building Stock Model update including satellite-based attributes and rooftop photovoltaics potential (`dbsm-r2025-eu-digital-building-stock-model-update-including-satellite-based-attributes-and-rooftop-photovoltaics-potential`)
+- Disposable income of households per capita(€) in the city of Barcelona (`disposable-income-of-households-per-capita-in-the-city-of-barcelona`)
+- E-shop users - statistics (`e-shop-users-statistics`)
+- electronic European Minerals Yearbook (e-MYB) / Mintell4EU (centroids) (`electronic-european-minerals-yearbook-e-myb-mintell4eu-centroids`)
+- Estadísticas descriptivas de la muestra final [Dataset] (Traducción automática) (`estadisticas-descriptivas-de-la-muestra-final-dataset-traduccion-automatica`)
+- Estadísticas descriptivas para variables Resumen Similaridad Puntuación y SharedDyad [Dataset] (Traducción automática) (`estadisticas-descriptivas-para-variables-resumen-similaridad-puntuacion-y-shareddyad-dataset-traduccion-automatica`)
+- Finanzdaten der Stadt Zürich (`finanzdaten-der-stadt-zurich-2`)
+- Indicators - Civil status (`indicators-civil-status`)
+- …and 34 more
+
+### Removed (59)
+- Orthophotographie Infrarouge - Départements Allier, Cantal, Loire, Haute-Loire, Puy de Dôme - PVA été 2016 (`accueil`)
+- Disposable income of households per capita(€) in the city of Barcelona (`bot-detection`)
+- Quality of bathing water (`eaux-de-baignade`)
+- Bathing water (`eaux-de-baignade-1`)
+- Consumption Coverage, Hourly National Statistics (`european-data-portal`)
+- Consumption Coverage, Hourly National Statistics (`european-data-portal-8`)
+- Base Map Winter (Vector Tile Style) (`geoadminch`)
+- Nomenclature of Territorial Units for Statistics (NUTS) - Statistical Units - Data sets (2003 - 2021) (`gisco-data-distribution-api`)
+- Countries, 2016 - Administrative Units - Dataset (`gisco-data-distribution-api-1`)
+- Vereinfachte Umringe der Gebietskörperschaften (`gisdatakrznde`)
+- Office For National Statistics (`home`)
+- Subsidieregister 2017 Breda (`home-1`)
+- DBSM R2025: EU Digital Building Stock Model update including satellite-based attributes and rooftop photovoltaics potential (`index-of-ftpjrc`)
+- Warnungen (`index-of-weatheralerts`)
+- RV Komposit Niederschlagshöhe (`index-of-weatherradarcompositerv`)
+- RW Radarkomposit Niederschlagshöhen (`index-of-weatherradarradolanrw`)
+- PE Radarstandortprodukt Echotops (`index-of-weatherradarsitespe`)
+- PX250 Radarstandortprodukt Reflektivität (`index-of-weatherradarsitespx250`)
+- PZ Radarstandortprodukt Reflektivität (`index-of-weatherradarsitespz`)
+- Sweep radar data radial velocity precipitation scan (`index-of-weatherradarsitessweeppcpv`)
+- Sweep radar data reflectivity precipitation scan (`index-of-weatherradarsitessweeppcpz`)
+- Sweep radar data radial velocity volume scan (`index-of-weatherradarsitessweepvolz`)
+- Indicators - Civil status (`indicateurs`)
+- Indicators - Nationalities (`indicateurs-1`)
+- Datos de Open Social Data (`inicio`)
+- …and 34 more
+
+### State changes (253)
+- Zugriffsstatistiken von moers.de für 2017 (`access-statistics-by-moersde-for-2017`) — VERIFIED → FAILING
+- Zugriffsstatistiken von moers.de für 2019 (`access-statistics-by-moersde-for-2019`) — VERIFIED → FAILING
+- Zugriffsstatistiken von moers.de für 2025 (`access-statistics-by-moersde-for-2025`) — VERIFIED → FAILING
+- Zugriffsstatistiken von moers.de für 2021 (`access-statistics-of-moersde-for-2021`) — VERIFIED → FAILING
+- AGGLO - Situation au début de l'Empire romain (`agglo-situation-au-debut-de-lempire-romain`) — STALE → VERIFIED
+- Agglo - Tâche urbaine 2005 (`agglo-tache-urbaine-2005`) — VERIFIED → STALE
+- Aménagements cyclables (`amenagements-cyclables-1`) — VERIFIED → STALE
+- API Entreprise (`api-entreprise`) — UNVERIFIED → VERIFIED
+- API Tierce Déclaration Pajemploi (`api-tierce-declaration-pajemploi`) — VERIFIED → STALE
+- API Tiers de prestation (`api-tiers-de-prestation`) — VERIFIED → STALE
+- Archivale des Monats Stadt Aachen (`archivale-des-monats-stadt-aachen`) — STALE → VERIFIED
+- Arrêtés du Président - Mandat 2021 2028 Région Centre-Val de Loire (`arretes-du-president-mandat-2021-2028-region-centre-val-de-loire`) — VERIFIED → STALE
+- Atlas des arbres par carré de 500x500 mètres (`atlas-des-arbres-par-carre-de-500x500-metres`) — VERIFIED → STALE
+- Bak (`bak`) — VERIFIED → FAILING
+- Bassins versants des stations hydrométriques (`bassins-versants-des-stations-hydrometriques`) — STALE → VERIFIED
+- Budget expenditure (`budget-expenditure`) — VERIFIED → STALE
+- Budget primitif 2022 du CCAS de la ville de Bordeaux (`budget-primitif-2022-du-ccas-de-la-ville-de-bordeaux`) — VERIFIED → STALE
+- Μέση ετήσια μέγιστη θερμοκρασία (°C) - TX (`c-tx-3`) — STALE → VERIFIED
+- Carte du risque d'érosion des sols cultivés (`carte-du-risque-derosion-des-sols-cultives`) — STALE → VERIFIED
+- Χρήσεις Γης και Προστασία Περιβάλλοντος (`chriseis-gis-kai-prostasia-perivallontos`) — STALE → VERIFIED
+- Clasificación del grado de urbanización (`clasificacion-del-grado-de-urbanizacion`) — UNVERIFIED → VERIFIED
+- Compte Administratif 2016 de Bordeaux Métropole (`compte-administratif-2016-de-bordeaux-metropole`) — VERIFIED → STALE
+- Consommation et production électrique du quartier Bastide (`consommation-et-production-electrique-du-quartier-bastide`) — STALE → VERIFIED
+- Consumption of elecricity in the rural areas including consumption for agricultural production (`consumption-of-elecricity-in-the-rural-areas-including-consumption-for-agricultural-production`) — VERIFIED → STALE
+- Courbes d'exposition au bruit des aéronefs entre 5 et 6 heures (`courbes-dexposition-au-bruit-des-aeronefs-entre-5-et-6-heures`) — VERIFIED → STALE
+- …and 228 more
+
 ## 2026-12-30
 
 ### Removed (2)

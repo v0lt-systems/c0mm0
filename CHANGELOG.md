@@ -2,6 +2,36 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2027-01-01
+
+### State changes (387)
+- Αριθμός ημερών ανά έτος με ΤΧ > 35 °C - πολύ θερμές ημέρες (`35-c-2`) — STALE → VERIFIED
+- 3ewijzigingomgevingsplan 20251128 (`3ewijzigingomgevingsplan-20251128`) — FAILING → VERIFIED
+- a_008018FS000424-1976E (`a008018fs000424-1976e`) — STALE → VERIFIED
+- Abribus sur la voirie départementale à Issy (`abribus-sur-la-voirie-departementale-a-issy`) — VERIFIED → STALE
+- Aeroporturile principale din România (art. 7 dIn Directiva 2002/49/CE) (`aeroporturile-principale-din-romania-art-7-din-directiva-200249ce`) — VERIFIED → STALE
+- Agglo - Aires urbaines - Stratégie du PA (`agglo-aires-urbaines-strategie-du-pa`) — VERIFIED → STALE
+- Agglo - Pôles d'activité métropolitains - Stratégie du PA (`agglo-poles-dactivite-metropolitains-strategie-du-pa`) — VERIFIED → STALE
+- AGGLO - Saboia carolingienne (`agglo-saboia-carolingienne`) — VERIFIED → STALE
+- AGGLO - Situation de 1567 à 1601 (`agglo-situation-de-1567-a-1601`) — VERIFIED → STALE
+- Aménagements transports collectifs (`amenagements-transports-collectifs`) — VERIFIED → STALE
+- AM.Naturvårdsavtal upprättade av Skogsstyrelsen.WMS (`amnaturvardsavtal-upprattade-av-skogsstyrelsenwms`) — VERIFIED → STALE
+- Analysis climatique 2020 - Vitesse et direction du vent nocturne, résolution 200m, 2020-2049 (`analysis-climatique-2020-vitesse-et-direction-du-vent-nocturne-resolution-200m-2020-2049`) — STALE → VERIFIED
+- Aquathermie (`aquathermie`) — FAILING → UNVERIFIED
+- [Archive]Emploi au lieu de travail 2017 selon la profession en Région Centre-Val de Loire (`archiveemploi-au-lieu-de-travail-2017-selon-la-profession-en-region-centre-val-de-loire`) — STALE → VERIFIED
+- Arrears with payments for dwellings by type of ownership (`arrears-with-payments-for-dwellings-by-type-of-ownership`) — VERIFIED → STALE
+- Axis cantonal roads (`axis-cantonal-roads`) — STALE → VERIFIED
+- Basement Technical Cadastre (CTSS) - Heating Probe Areas (`basement-technical-cadastre-ctss-heating-probe-areas`) — VERIFIED → STALE
+- Baustellen Stadt Aachen (`baustellen-stadt-aachen`) — VERIFIED → STALE
+- BOAMP (`boamp`) — VERIFIED → STALE
+- Deutsche Bundesbank — ECB euro reference exchange rates, exchange rates in particular countries, special drawing rights, p (BBEX3) (`bundesbank-ecb-euro-reference-exchange-rates-exchange-rates-in-particular-countries-special-drawing-rights-p-bbex3`) — FAILING → VERIFIED
+- Deutsche Bundesbank — Effective Exchange Rates (BBEE1) (`bundesbank-effective-exchange-rates-bbee1`) — FAILING → UNVERIFIED
+- Μέση ετήσια θερμοκρασία (°C) - TG (`c-tg-2`) — STALE → VERIFIED
+- Μέση ετήσια ελάχιστη θερμοκρασία (°C) - TN (`c-tn-2`) — STALE → VERIFIED
+- Cavités souterraines (`cavites-souterraines`) — VERIFIED → UNVERIFIED
+- Ceny ofertowe mieszkań dewelopera WIEL-BUD Krzysztof Adam Wielgosz (`ceny-ofertowe-mieszkan-dewelopera-wiel-bud-krzysztof-adam-wielgosz`) — VERIFIED → FAILING
+- …and 362 more
+
 ## 2026-12-31
 
 ### Added (59)

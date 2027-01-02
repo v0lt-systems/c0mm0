@@ -2,6 +2,39 @@
 
 Derived nightly from snapshot diffs. Live feed: https://c0mm0.com/api/v1/feeds/rss
 
+## 2027-01-02
+
+### Removed (1)
+- Trafic annuel entrant par station du réseau ferré 2018 (`trafic-annuel-entrant-par-station-du-reseau-ferre-2018`)
+
+### State changes (307)
+- 008018FS000424-1976E (`008018fs000424-1976e`) — STALE → VERIFIED
+- Αριθμός ημερών ανά έτος με ΤΧ > 30 °C - θερμές ημέρες (`30-c-2`) — STALE → VERIFIED
+- Date statistice activitate A.N.C. Iunie 2018 (`activity-statistics-anc-june-2018`) — VERIFIED → STALE
+- Agglo - Carroyage de population et emplois (`agglo-carroyage-de-population-et-emplois`) — VERIFIED → STALE
+- Agglo - Sites et objets inscrits (surfaces) (`agglo-sites-et-objets-inscrits-surfaces`) — STALE → VERIFIED
+- Agrégation statistiques population et parc immobilier (secteurs ville de Genève) (`agregation-statistiques-population-et-parc-immobilier-secteurs-ville-de-geneve`) — VERIFIED → STALE
+- Agrégats segmentés de production électrique au pas 1/2 h – Maille nationale (`agregats-segmentes-de-production-electrique-au-pas-12-h-maille-nationale`) — VERIFIED → STALE
+- Aldeias de Montanha (`aldeias-de-montanha`) — VERIFIED → STALE
+- Aldeias de Xisto (`aldeias-de-xisto`) — VERIFIED → STALE
+- Aldeias Históricas (`aldeias-historicas`) — VERIFIED → STALE
+- Aldeias Vinhateiras (`aldeias-vinhateiras`) — VERIFIED → STALE
+- API Impôt particulier (`api-impot-particulier`) — STALE → VERIFIED
+- Arch Archeologische Waardenkaart (`arch-archeologische-waardenkaart`) — FAILING → UNVERIFIED
+- Archivage des adresses (`archivage-des-adresses`) — VERIFIED → STALE
+- Autorisation de construire - Dossier (`autorisation-de-construire-dossier`) — STALE → VERIFIED
+- Bak (`bak`) — FAILING → VERIFIED
+- Base Nationale des Bâtiments - GPS (`base-nationale-des-batiments-gps`) — STALE → VERIFIED
+- Basement Technical Cadastre (CTSS) - Various points (`basement-technical-cadastre-ctss-various-points`) — STALE → VERIFIED
+- Bâtiments et objets classés (`batiments-et-objets-classes`) — VERIFIED → STALE
+- Begroeidterreindeel (`begroeidterreindeel`) — FAILING → VERIFIED
+- Bestemmingsplan (`bestemmingsplan`) — FAILING → VERIFIED
+- Bien-fonds d'arbres d'ornements (`bien-fonds-darbres-dornements`) — VERIFIED → STALE
+- Bijzondere Parkeercapaciteit (`bijzondere-parkeercapaciteit`) — FAILING → VERIFIED
+- Bilan électrique (`bilan-electrique`) — VERIFIED → STALE
+- Μέση ετήσια μέγιστη θερμοκρασία (°C) - TX (`c-tx-2`) — STALE → VERIFIED
+- …and 282 more
+
 ## 2027-01-01
 
 ### State changes (387)
